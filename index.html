@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Bíblico</title>
+<meta name="description" content="Mapas interativos para ler a Bíblia: relevo real, tribos, reinos, viagens e leitura capítulo a capítulo, em português e inglês.">
+<meta property="og:title" content="Atlas Bíblico">
+<meta property="og:description" content="Mapas interativos para ler a Bíblia, livro a livro. Imprimem em A4.">
+<meta property="og:image" content="https://eusoubrasileiro.github.io/atlas-biblico/samuel/preview.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE calm, exact, for everyday Bible reading
+   IDEA the contents page of a printed Bible atlas: one plate per book
+   PICTURE each atlas shown by its own map, large
+   COLOUR paper white, ink, the relief's greens and the Mediterranean blue as accent
+   TYPE EB Garamond for titles, Inter for text
+   LAYOUT one column of plates, map left and text right; stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#141517);--ink:light-dark(#1b1d22,#ece9e2);--mute:light-dark(#5b5f66,#a4a7ad);--line:light-dark(#dedad0,#33363b);--card:light-dark(#ffffff,#1c1f22);--acc:light-dark(#2a6496,#8db8de)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:18px}
+h1{font:600 clamp(36px,5vw,52px)/1.05 "EB Garamond",Georgia,serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+header p{margin:8px 0 0;color:var(--mute);max-width:62ch}
+#lang{min-height:44px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--ink);padding:0 16px;font:500 15px Inter,sans-serif;cursor:pointer;flex:none}
+#lang:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.plates{display:grid;gap:28px;margin-top:32px}
+.plate{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;transition:box-shadow .2s}
+.plate:hover{box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.plate img{width:100%;height:100%;min-height:260px;object-fit:cover;object-position:left top;display:block;border-right:1px solid var(--line)}
+.plate div{padding:26px 28px}
+.plate h2{font:600 32px/1.1 "EB Garamond",serif;margin:0 0 4px}
+.plate .ref{color:var(--mute);font-size:14px;margin:0 0 14px}
+.plate ul{margin:0 0 18px;padding-left:18px}
+.plate li{margin-bottom:4px}
+.go{display:inline-block;font-weight:600;color:var(--acc)}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+footer a{color:var(--acc)}
+@media (max-width:720px){.plate{grid-template-columns:1fr}.plate img{min-height:200px;max-height:240px;border-right:0;border-bottom:1px solid var(--line)}.plate div{padding:20px}}
+@media (prefers-reduced-motion:reduce){.plate{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1 id="t"></h1><p id="s"></p></div><button id="lang" type="button"></button></header>
+<main class="plates" id="plates"></main>
+<footer id="f"></footer>
+</div>
+<script>
+{
+// One entry per atlas. Add a book: put its folder next to samuel/ and add it here.
+const ATLASES=[
+ {href:'samuel/',img:'samuel/preview.jpg',
+  pt:{title:'1–2 Samuel',ref:'Samuel, Saul e Davi · c. 1100–970 a.C.',items:['Relevo real, rios e o antigo mar Morto','Partilha das tribos e o que elas de fato ocupavam','Reinos de Saul, de Isbosete e Davi, e de Davi','Viagens passo a passo e leitura capítulo a capítulo','Impressão em A4 com legenda e detalhe ampliado']},
+  en:{title:'1–2 Samuel',ref:'Samuel, Saul and David · c. 1100–970 BC',items:['Real relief, rivers and the ancient Dead Sea','Tribal allotments and what the tribes actually held','The kingdoms of Saul, Ish-bosheth and David','Journeys step by step and chapter-by-chapter reading','A4 printing with key and enlarged detail']}}
+];
+const TX={pt:{t:'Atlas Bíblico',s:'Mapas interativos para ler a Bíblia, livro a livro. Clique num lugar para ver o que aconteceu ali, ou leia capítulo a capítulo enquanto o mapa acompanha.',open:'Abrir o atlas →',lang:'English',f:'Relevo: Terrain Tiles (SRTM, AWS). Rios: © colaboradores do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Lugares: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY). Fronteiras reconstruídas do texto bíblico; aproximadas. <a href="https://github.com/eusoubrasileiro/atlas-biblico">Código no GitHub</a>.'},
+ en:{t:'Bible Atlas',s:'Interactive maps for reading the Bible, book by book. Click a place to see what happened there, or read chapter by chapter while the map follows.',open:'Open the atlas →',lang:'Português',f:'Relief: Terrain Tiles (SRTM, AWS). Rivers: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Sites: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY). Borders reconstructed from the biblical text; approximate. <a href="https://github.com/eusoubrasileiro/atlas-biblico">Code on GitHub</a>.'}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='pt';try{L=localStorage.getItem('samuelAtlasLang')||((navigator.language||'').toLowerCase().startsWith('pt')?'pt':'en')}catch(e){}
+if(!TX[L])L='pt';
+function render(){const T=TX[L];document.documentElement.lang=L=='pt'?'pt-BR':'en';document.title=T.t;
+ document.getElementById('t').textContent=T.t;document.getElementById('s').textContent=T.s;document.getElementById('lang').textContent=T.lang;document.getElementById('f').innerHTML=T.f;
+ document.getElementById('plates').innerHTML=ATLASES.map(a=>{const c=a[L];return `<a class="plate" href="${a.href}"><img src="${a.img}" alt="" loading="lazy"><div><h2>${esc(c.title)}</h2><p class="ref">${esc(c.ref)}</p><ul>${c.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><span class="go">${esc(T.open)}</span></div></a>`}).join('')}
+document.getElementById('lang').onclick=()=>{L=L=='pt'?'en':'pt';try{localStorage.setItem('samuelAtlasLang',L)}catch(e){}render()};
+render();
+}
+</script>
+</body>
+</html>
