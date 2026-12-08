@@ -1,0 +1,8 @@
+[
+ {"atlas":"genesis","name":"1 Noé, o Ararate e as nações (Gn 8-11)","sheet":{"mode":"nations","routes":["noah"],"or":"landscape","lang":"pt","sub":"Noé, o Ararate e as nações (Gn 8–11)"}},
+ {"atlas":"genesis","name":"2 A viagem de Abraão (Gn 11-13)","sheet":{"mode":"world","routes":["terah","abram"],"or":"landscape","steps":true,"lang":"pt","sub":"A viagem de Abraão: de Ur a Canaã e ao Egito (Gn 11–13)"}},
+ {"atlas":"genesis","name":"3 Abraão e Isaque em Canaã (Gn 14-26)","sheet":{"mode":"peoples","routes":["kings","abraham","isaac"],"view":[33.45,33.85,29.85,36.75],"or":"portrait","lang":"pt","sub":"Abraão e Isaque em Canaã (Gn 14–26)"}},
+ {"atlas":"genesis","name":"4 Jacó e José (Gn 28-50)","sheet":{"mode":"peoples","routes":["jacob","joseph","toegypt"],"view":[37.3,30.4,29.6,40.2],"or":"portrait","steps":true,"lang":"pt","sub":"Jacó e José: de Harã a Canaã e ao Egito (Gn 28–50)"}},
+ {"atlas":"samuel","name":"5 As doze tribos de Israel (Js 13-19)","sheet":{"mode":"allot","routes":[],"or":"portrait","lang":"pt","sub":"A herança das doze tribos (Josué 13–19)"}},
+ {"atlas":"samuel","name":"6 O reino de Davi (2Sm 5-10)","sheet":{"mode":"david","routes":["david"],"or":"portrait","lang":"pt","sub":"O reino de Davi no auge (2 Samuel 5–10)"}}
+]

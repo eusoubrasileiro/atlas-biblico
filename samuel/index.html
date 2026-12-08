@@ -476,8 +476,8 @@ function scaleBar(x0,y0,w,h,k,sbRight,naLeft){k*=1.45;const tgt=w*.2/9;const km=
  g+=t(bx,'0')+t(bx+L9/2,km/2)+t(bx+L9,km+' km');
  const nx=naLeft?x0+w*.045:x0+w-w*.045,ny=y0+h*.045+14*k;g+=`<g><path d="M${nx} ${ny-12*k}L${nx+5*k} ${ny+5*k}L${nx} ${ny+1.5*k}L${nx-5*k} ${ny+5*k}Z" fill="#1b1d22" stroke="#fff" stroke-width="${.8*k}"/><text x="${nx}" y="${ny-15*k}" text-anchor="middle" font-size="${11*k}" font-weight="700">N</text></g>`;
  return {g,rects:[{x:bx-6*k,y:by-15*k,w:L9+22*k,h:bh+24*k},{x:nx-8*k,y:ny-28*k,w:16*k,h:36*k}]}}
-function sheetHead(){const T=PTX[L];const md=st.mode;let sub=TXT[L].pername[md]||'';const vr=visRoutes();
- if(st.focus)sub=(sub?sub+' · ':'')+ROUTE[st.focus].name;else if(!sub&&vr.length==1)sub=vr[0].name;
+function sheetHead(){const T=PTX[L];const md=st.mode;let sub=st.subx||TXT[L].pername[md]||'';const vr=visRoutes();
+ if(st.subx);else if(st.focus)sub=(sub?sub+' · ':'')+ROUTE[st.focus].name;else if(!sub&&vr.length==1)sub=vr[0].name;
  let mt='';if(st.tab=='read'&&st.ch>=0){const c=CH[st.ch];mt=`${T.reading}: ${c.book} Samuel ${c.ch} · ${c.title}`}else mt=U.subtitle.split(/\.\s/)[0]+'.';
  return `<div class="sh-head"><div><h1>${esc(U.title)}</h1>${sub?`<div class="md">${esc(sub)}</div>`:''}</div><div class="mt">${esc(mt)}</div></div>`}
 function sheetFoot(n){const T=PTX[L];const d=new Date();const ds=d.toLocaleDateString(L=='pt'?'pt-BR':'en-GB',{day:'numeric',month:'long',year:'numeric'});return `<div class="sh-foot"><span>${esc(T.credits)}</span><span style="white-space:nowrap">${esc(T.made)} · ${esc(ds)}${n?' · '+n:''}</span></div>`}
@@ -550,6 +550,12 @@ window.addEventListener('beforeprint',()=>{if(!document.body.classList.contains(
 window.addEventListener('afterprint',()=>{if(!IN_FRAME)localPrintDone()});
 $('#lang').onclick=()=>{L=L=='pt'?'en':'pt';save();loadLang();drawStatic();render();pdlgText()};
 loadLang();drawStatic();render();pdlgText();
+// scripted A4 sheet: open index.html#sheet={"mode":..,"routes":[..],"view":[lat0,lon0,lat1,lon1],"or":"landscape","steps":true,"lang":"pt"}
+window.atlas={sheet:o=>{if(o.lang&&o.lang!=L){L=o.lang;loadLang()}if(o.mode)st.mode=o.mode;if(o.routes)st.routes=new Set(o.routes);st.focus=o.focus||null;st.subx=o.sub||null;st.sel=null;st.terr=null;st.ch=-1;st.tab='layers';
+ if(o.view){const[x0,y0]=P(o.view[0],o.view[1]),[x1,y1]=P(o.view[2],o.view[3]);vb.x=x0;vb.y=y0;vb.w=x1-x0;vb.h=y1-y0}
+ Object.assign(popt,{or:o.or||'portrait',ex:o.view?'view':'whole',steps:!!o.steps});drawStatic();render();return standalone()}};
+if(location.hash.startsWith('#sheet=')){const o=JSON.parse(decodeURIComponent(location.hash.slice(7)));const imgs=typeof RIMGS!='undefined'?RIMGS.map(x=>x.im):[RIMG];
+ Promise.all(imgs.map(im=>im.complete&&im.naturalWidth?0:new Promise(r=>{im.onload=r;im.onerror=r}))).then(()=>document.fonts.load('600 16px "EB Garamond"')).then(()=>document.fonts.ready).then(()=>{TWC.clear();const h=window.atlas.sheet(o).replace(/<script>[\s\S]*?<\/script>/,'');document.open();document.write(h);document.close()})}
 }
 </script>
 </body>

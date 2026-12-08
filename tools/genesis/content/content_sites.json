@@ -1,0 +1,3486 @@
+{
+ "en": {
+  "sites": [
+   {
+    "id": "ur",
+    "name": "Ur of the Chaldeans",
+    "modern": "Tell el-Muqayyar, Iraq; some place it at Şanlıurfa, Turkey",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 11:28",
+      "text": "Haran, Abram's brother, dies in Ur, his native land, while his father Terah is still alive."
+     },
+     {
+      "ref": "Gen 11:31",
+      "text": "Terah takes Abram, Sarai and Lot and leaves Ur to go to Canaan, but they settle in Haran."
+     },
+     {
+      "ref": "Gen 15:7",
+      "text": "The LORD tells Abram: \"I am the LORD who brought you out from Ur of the Chaldeans.\""
+     },
+     {
+      "ref": "Josh 24:2",
+      "text": "Joshua recalls that Terah's family lived beyond the Euphrates and served other gods."
+     },
+     {
+      "ref": "Neh 9:7",
+      "text": "The Levites praise God, who chose Abram and brought him out of Ur."
+     },
+     {
+      "ref": "Acts 7:2-4",
+      "text": "Stephen says God appeared to Abraham in Mesopotamia, before he lived in Haran."
+     }
+    ]
+   },
+   {
+    "id": "urfa",
+    "name": "Urfa (northern \"Ur\")",
+    "modern": "Şanlıurfa, Turkey",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 11:28,31",
+      "text": "Some read Ur as a town near Haran; a local Jewish and Islamic tradition puts Abraham's birth at Urfa."
+     },
+     {
+      "ref": "",
+      "text": "Most scholars prefer Ur in southern Iraq, in the land the Chaldeans later held."
+     }
+    ]
+   },
+   {
+    "id": "harran",
+    "name": "Haran",
+    "modern": "Harran, Turkey (Şanlıurfa province)",
+    "meaning": "\"road\" or \"caravan route\" (Akkadian harranu)",
+    "events": [
+     {
+      "ref": "Gen 11:31-32",
+      "text": "Terah's family settles in Haran, and Terah dies there."
+     },
+     {
+      "ref": "Gen 12:4-5",
+      "text": "At 75, Abram leaves Haran with Sarai, Lot and all they had gained there."
+     },
+     {
+      "ref": "Gen 24:10",
+      "text": "Abraham's servant comes to Aram-naharaim, to the city of Nahor, to find a wife for Isaac."
+     },
+     {
+      "ref": "Gen 27:43",
+      "text": "Rebekah tells Jacob to flee from Esau to her brother Laban in Haran."
+     },
+     {
+      "ref": "Gen 29:4-30",
+      "text": "Jacob meets Rachel at the well and works for Laban seven years for Leah and seven for Rachel."
+     },
+     {
+      "ref": "Gen 31:17-21",
+      "text": "After twenty years Jacob leaves secretly with his wives, children and flocks."
+     }
+    ]
+   },
+   {
+    "id": "babel",
+    "name": "Babel (Babylon)",
+    "modern": "Babylon, near Hillah, Iraq",
+    "meaning": "Gen 11:9 links it to Hebrew balal, \"to confuse\"; in Akkadian, \"gate of god\"",
+    "events": [
+     {
+      "ref": "Gen 10:10",
+      "text": "Babel is the first city of Nimrod's kingdom, in the land of Shinar."
+     },
+     {
+      "ref": "Gen 11:1-4",
+      "text": "People settle in Shinar and build a city with a tower whose top would reach the heavens."
+     },
+     {
+      "ref": "Gen 11:5-9",
+      "text": "The LORD confuses their language and scatters them over the earth; the city is called Babel."
+     }
+    ]
+   },
+   {
+    "id": "erech",
+    "name": "Erech",
+    "modern": "Uruk (Warka), Iraq",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:10",
+      "text": "Erech is one of the first cities of Nimrod's kingdom in Shinar."
+     },
+     {
+      "ref": "",
+      "text": "Uruk was one of the oldest and greatest cities of Sumer, where early writing appears."
+     }
+    ]
+   },
+   {
+    "id": "accad",
+    "name": "Accad",
+    "modern": "Agade, not yet found; probably near Baghdad, Iraq",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:10",
+      "text": "Accad is one of the first cities of Nimrod's kingdom in Shinar."
+     },
+     {
+      "ref": "",
+      "text": "It was the capital of Sargon of Akkad, who built the first great empire of Mesopotamia (c. 2300 BC)."
+     }
+    ]
+   },
+   {
+    "id": "nineveh",
+    "name": "Nineveh",
+    "modern": "Mosul (Kuyunjik and Nebi Yunus mounds), Iraq",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:11",
+      "text": "From Shinar Nimrod goes into Assyria and builds Nineveh."
+     },
+     {
+      "ref": "Jonah 3:3",
+      "text": "Centuries later Jonah preaches in Nineveh, \"an exceedingly great city\"."
+     }
+    ]
+   },
+   {
+    "id": "calah",
+    "name": "Calah",
+    "modern": "Nimrud, Iraq",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:11-12",
+      "text": "Nimrod builds Calah, and Resen between Nineveh and Calah, \"the great city\"."
+     }
+    ]
+   },
+   {
+    "id": "asshur",
+    "name": "Asshur",
+    "modern": "Qal'at Sherqat, Iraq",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:11",
+      "text": "Asshur gives its name to the land of Assyria, where Nimrod builds his cities."
+     },
+     {
+      "ref": "",
+      "text": "The city of Asshur was the first capital of Assyria, on the Tigris."
+     }
+    ]
+   },
+   {
+    "id": "mari",
+    "name": "Mari",
+    "modern": "Tell Hariri, Syria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Not named in the Bible. Its royal archive of c. 1800 BC shows names and customs like those of the patriarchs."
+     },
+     {
+      "ref": "Gen 24:10",
+      "text": "The Mari letters mention Harran and a town called Nahur; compare \"the city of Nahor\"."
+     }
+    ]
+   },
+   {
+    "id": "susa",
+    "name": "Susa",
+    "modern": "Shush, Iran",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:1",
+      "text": "Susa was the chief city of Elam, the land of King Chedorlaomer, leader of the four kings."
+     },
+     {
+      "ref": "Neh 1:1; Esth 1:2",
+      "text": "Much later, Nehemiah and Esther live in \"Susa the citadel\", a Persian capital."
+     }
+    ]
+   },
+   {
+    "id": "carchemish",
+    "name": "Carchemish",
+    "modern": "Karkamış, on the Turkey–Syria border",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "A main crossing of the Euphrates on the road from Haran to Canaan; caravans going south passed nearby."
+     },
+     {
+      "ref": "Jer 46:2",
+      "text": "In 605 BC Nebuchadnezzar of Babylon defeats Pharaoh Neco's army at Carchemish."
+     }
+    ]
+   },
+   {
+    "id": "aleppo",
+    "name": "Aleppo",
+    "modern": "Aleppo (Halab), Syria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Not named in the Bible. In the patriarchs' age it was Halab, capital of the kingdom of Yamhad, on the road from Haran to Damascus."
+     }
+    ]
+   },
+   {
+    "id": "hamath",
+    "name": "Hamath",
+    "modern": "Hama, Syria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:18",
+      "text": "The Hamathites are listed among the clans descended from Canaan."
+     },
+     {
+      "ref": "Num 34:8",
+      "text": "\"Lebo-hamath\", the entrance of Hamath, later marks the northern border of the promised land."
+     }
+    ]
+   },
+   {
+    "id": "damascus",
+    "name": "Damascus",
+    "modern": "Damascus, Syria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:15",
+      "text": "Abram pursues the four kings past Damascus, as far as Hobah."
+     },
+     {
+      "ref": "Gen 15:2",
+      "text": "Abram's heir, before Isaac is born, is his servant \"Eliezer of Damascus\"."
+     }
+    ]
+   },
+   {
+    "id": "hobah",
+    "name": "Hobah",
+    "modern": "Unknown; north of Damascus, Syria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:15-16",
+      "text": "Abram chases the kings to Hobah, north of Damascus, and brings back Lot and all the goods."
+     }
+    ]
+   },
+   {
+    "id": "sidon",
+    "name": "Sidon",
+    "modern": "Saida, Lebanon",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:15",
+      "text": "Sidon is the firstborn of Canaan."
+     },
+     {
+      "ref": "Gen 10:19",
+      "text": "The border of the Canaanites runs from Sidon toward Gerar, as far as Gaza."
+     },
+     {
+      "ref": "Gen 49:13",
+      "text": "Jacob blesses Zebulun: his border shall reach toward Sidon."
+     }
+    ]
+   },
+   {
+    "id": "hattusa",
+    "name": "Hattusa",
+    "modern": "Boğazkale, Turkey",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:15; 23:3-20",
+      "text": "Heth is a son of Canaan; Abraham buys the cave of Machpelah from the Hittites, the sons of Heth."
+     },
+     {
+      "ref": "",
+      "text": "Hattusa was the capital of the Anatolian Hittite empire, which is later (c. 1650–1180 BC); its link to the sons of Heth is debated."
+     }
+    ]
+   },
+   {
+    "id": "ararat",
+    "name": "Mount Ararat",
+    "modern": "Ağrı Dağı, Turkey (5,137 m)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 8:4",
+      "text": "The ark comes to rest \"on the mountains of Ararat\": the land of Urartu, not one named peak."
+     },
+     {
+      "ref": "Gen 8:15-20",
+      "text": "Noah, his family and the animals leave the ark; Noah builds an altar to the LORD."
+     },
+     {
+      "ref": "Gen 9:8-17",
+      "text": "God makes a covenant with Noah and every living creature, with the rainbow as its sign."
+     },
+     {
+      "ref": "",
+      "text": "Since the Middle Ages this peak has carried the name Ararat; no find of the ark here has been confirmed."
+     }
+    ]
+   },
+   {
+    "id": "cudi",
+    "name": "Mount Judi (Cudi Dağı)",
+    "modern": "Cudi Dağı near Cizre, Turkey — the Ark's landing place in older Jewish, Syriac and Islamic tradition",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 8:4",
+      "text": "Aramaic Targums, Syriac Christians and the Qur'an (\"al-Judi\") place the landing here, in the land of Qardu."
+     }
+    ]
+   },
+   {
+    "id": "durupinar",
+    "name": "Durupınar site",
+    "modern": "Durupınar formation, 30 km south of Ararat — a natural rock formation according to geologists",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Since 1959 some have claimed this boat-shaped ridge is the ark; geologists explain it as a natural formation."
+     }
+    ]
+   },
+   {
+    "id": "on",
+    "name": "On (Heliopolis)",
+    "modern": "Tell Hisn, Matariya, Cairo, Egypt",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 41:45",
+      "text": "Pharaoh gives Joseph Asenath, daughter of Potiphera, priest of On, as his wife."
+     },
+     {
+      "ref": "Gen 41:50-52",
+      "text": "Manasseh and Ephraim are born to Joseph and Asenath before the years of famine."
+     }
+    ]
+   },
+   {
+    "id": "memphis",
+    "name": "Memphis",
+    "modern": "Mit Rahina, south of Cairo, Egypt",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 12:14-20",
+      "text": "Genesis does not name Pharaoh's city; Memphis, the old capital, marks the court where Sarai is taken and Abram sent away."
+     },
+     {
+      "ref": "Hos 9:6",
+      "text": "Hosea names Memphis among the great cities of Egypt."
+     }
+    ]
+   },
+   {
+    "id": "rameses",
+    "name": "Rameses",
+    "modern": "Qantir / Tell el-Dab'a (ancient Avaris), Egypt",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 47:11",
+      "text": "Joseph settles his father and brothers \"in the land of Rameses\", the best of Egypt; the region is called by its later name."
+     },
+     {
+      "ref": "Exod 1:11; 12:37",
+      "text": "Later Israel builds the store city of Rameses as slaves, and sets out from there in the Exodus."
+     }
+    ]
+   },
+   {
+    "id": "shechem",
+    "name": "Shechem",
+    "modern": "Tell Balata, Nablus, West Bank",
+    "meaning": "\"shoulder\" (of the hills)",
+    "events": [
+     {
+      "ref": "Gen 12:6-7",
+      "text": "At the oak of Moreh the LORD appears to Abram and promises the land; Abram builds an altar."
+     },
+     {
+      "ref": "Gen 33:18-20",
+      "text": "Jacob buys a field near Shechem and builds an altar, El-Elohe-Israel."
+     },
+     {
+      "ref": "Gen 34",
+      "text": "Dinah is violated; Simeon and Levi take revenge by killing the men of the city."
+     },
+     {
+      "ref": "Gen 35:4",
+      "text": "Jacob's household gives up its foreign gods, and he buries them under the oak near Shechem."
+     },
+     {
+      "ref": "Gen 37:12-14",
+      "text": "Joseph's brothers pasture the flocks near Shechem, and Jacob sends Joseph to see how they are."
+     },
+     {
+      "ref": "Josh 24:32",
+      "text": "Joseph's bones, brought up from Egypt, are buried at Shechem in the field Jacob bought."
+     }
+    ]
+   },
+   {
+    "id": "bethel",
+    "name": "Bethel",
+    "modern": "Beitin, West Bank",
+    "meaning": "\"house of God\"",
+    "events": [
+     {
+      "ref": "Gen 12:8",
+      "text": "Abram pitches his tent between Bethel and Ai, builds an altar and calls on the name of the LORD."
+     },
+     {
+      "ref": "Gen 13:3-4",
+      "text": "Back from Egypt, Abram returns to the same altar and calls on the LORD again."
+     },
+     {
+      "ref": "Gen 28:10-22",
+      "text": "Fleeing Esau, Jacob dreams of a stairway to heaven; he renames Luz \"Bethel\" and makes a vow."
+     },
+     {
+      "ref": "Gen 35:1-15",
+      "text": "God sends Jacob back to Bethel; he builds an altar, and God confirms the name Israel and the promise."
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "name": "Ai",
+    "modern": "et-Tell, West Bank? (others: Khirbet el-Maqatir)",
+    "meaning": "\"the ruin\"",
+    "events": [
+     {
+      "ref": "Gen 12:8",
+      "text": "Abram camps with Bethel to the west and Ai to the east."
+     },
+     {
+      "ref": "Gen 13:3",
+      "text": "He returns to the place between Bethel and Ai where his tent had been at first."
+     }
+    ]
+   },
+   {
+    "id": "salem",
+    "name": "Salem (Jerusalem)",
+    "modern": "Jerusalem",
+    "meaning": "\"peace\"",
+    "events": [
+     {
+      "ref": "Gen 14:18-20",
+      "text": "Melchizedek, king of Salem and priest of God Most High, brings bread and wine and blesses Abram."
+     },
+     {
+      "ref": "Gen 22:2-14",
+      "text": "On a mountain in the land of Moriah God tests Abraham, and the LORD provides a ram in place of Isaac."
+     },
+     {
+      "ref": "2 Chr 3:1",
+      "text": "Solomon builds the temple in Jerusalem \"on Mount Moriah\"."
+     },
+     {
+      "ref": "Ps 76:2",
+      "text": "A psalm sets Salem beside Zion as the place where God dwells."
+     }
+    ]
+   },
+   {
+    "id": "bethlehem",
+    "name": "Bethlehem (Ephrath)",
+    "modern": "Bethlehem, West Bank",
+    "meaning": "\"house of bread\"",
+    "events": [
+     {
+      "ref": "Gen 35:16-20",
+      "text": "On the way to Ephrath, Rachel dies giving birth to Benjamin; Jacob sets up a pillar on her grave."
+     },
+     {
+      "ref": "Gen 48:7",
+      "text": "In Egypt the old Jacob remembers burying Rachel on the way to Ephrath, that is Bethlehem."
+     },
+     {
+      "ref": "Mic 5:2",
+      "text": "Micah foretells that a ruler of Israel will come from Bethlehem Ephrathah."
+     }
+    ]
+   },
+   {
+    "id": "hebron",
+    "name": "Hebron (Kiriath-arba)",
+    "modern": "Hebron (el-Khalil), West Bank; the Cave of the Patriarchs",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 13:18",
+      "text": "Abram settles by the oaks of Mamre, which are at Hebron, and builds an altar."
+     },
+     {
+      "ref": "Gen 23",
+      "text": "Sarah dies; Abraham buys the cave of Machpelah from Ephron the Hittite for 400 shekels."
+     },
+     {
+      "ref": "Gen 25:9-10",
+      "text": "Isaac and Ishmael bury Abraham in the cave of Machpelah, beside Sarah."
+     },
+     {
+      "ref": "Gen 35:27-29",
+      "text": "Jacob comes home to Isaac at Hebron; Isaac dies at 180, and Esau and Jacob bury him."
+     },
+     {
+      "ref": "Gen 37:14",
+      "text": "Jacob sends Joseph from the valley of Hebron to find his brothers."
+     },
+     {
+      "ref": "Gen 49:29-32; 50:13",
+      "text": "Jacob asks to be buried at Machpelah, and his sons carry him there from Egypt."
+     }
+    ]
+   },
+   {
+    "id": "mamre",
+    "name": "Mamre",
+    "modern": "Ramat el-Khalil, north of Hebron, West Bank",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 13:18",
+      "text": "Abram moves his tent to the oaks of Mamre and builds an altar to the LORD."
+     },
+     {
+      "ref": "Gen 14:13",
+      "text": "Living at Mamre, Abram hears that Lot has been taken captive."
+     },
+     {
+      "ref": "Gen 18:1-15",
+      "text": "Three visitors come to Abraham's tent; the LORD promises that Sarah will have a son."
+     },
+     {
+      "ref": "Gen 23:17-19",
+      "text": "The cave of Machpelah lies east of Mamre."
+     }
+    ]
+   },
+   {
+    "id": "beersheba",
+    "name": "Beersheba",
+    "modern": "Tel Beersheba (Tell es-Seba'), Israel",
+    "meaning": "\"well of the oath\" or \"well of seven\" (Gen 21:31)",
+    "events": [
+     {
+      "ref": "Gen 21:14",
+      "text": "Sent away by Abraham, Hagar wanders with Ishmael in the wilderness of Beersheba."
+     },
+     {
+      "ref": "Gen 21:22-33",
+      "text": "Abraham and Abimelech swear a covenant over a well; Abraham plants a tamarisk and calls on the Everlasting God."
+     },
+     {
+      "ref": "Gen 22:19",
+      "text": "After Moriah, Abraham lives at Beersheba."
+     },
+     {
+      "ref": "Gen 26:23-33",
+      "text": "The LORD appears to Isaac; Isaac builds an altar, makes peace with Abimelech and his servants find water."
+     },
+     {
+      "ref": "Gen 28:10",
+      "text": "Jacob leaves Beersheba and sets out for Haran."
+     },
+     {
+      "ref": "Gen 46:1-5",
+      "text": "Israel offers sacrifices here; God tells him not to fear going down to Egypt."
+     }
+    ]
+   },
+   {
+    "id": "gerar",
+    "name": "Gerar",
+    "modern": "Tel Haror (Tell Abu Hureira), Israel",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:19",
+      "text": "Gerar lies on the southern border of the Canaanites."
+     },
+     {
+      "ref": "Gen 20",
+      "text": "Abraham says Sarah is his sister; God warns King Abimelech in a dream, and he returns her."
+     },
+     {
+      "ref": "Gen 26:1-11",
+      "text": "In a famine Isaac stays in Gerar and says the same of Rebekah."
+     },
+     {
+      "ref": "Gen 26:12-22",
+      "text": "Isaac reaps a hundredfold; the Philistines envy him and quarrel over his wells."
+     }
+    ]
+   },
+   {
+    "id": "rehoboth",
+    "name": "Rehoboth",
+    "modern": "Uncertain; often placed at Ruheibeh, southwest of Beersheba, Israel",
+    "meaning": "\"broad places\", \"room\"",
+    "events": [
+     {
+      "ref": "Gen 26:22",
+      "text": "Isaac digs a well no one quarrels over and names it Rehoboth: \"Now the LORD has made room for us.\""
+     }
+    ]
+   },
+   {
+    "id": "lahairoi",
+    "name": "Beer-lahai-roi",
+    "modern": "Unknown; in the Negev \"between Kadesh and Bered\" (Gen 16:14)",
+    "meaning": "\"well of the Living One who sees me\"",
+    "events": [
+     {
+      "ref": "Gen 16:7-14",
+      "text": "The angel of the LORD finds the runaway Hagar at a spring; she calls God \"a God of seeing\"."
+     },
+     {
+      "ref": "Gen 24:62",
+      "text": "Isaac has come from Beer-lahai-roi when Rebekah arrives."
+     },
+     {
+      "ref": "Gen 25:11",
+      "text": "After Abraham's death, Isaac settles at Beer-lahai-roi."
+     }
+    ]
+   },
+   {
+    "id": "kadesh",
+    "name": "Kadesh (En-mishpat)",
+    "modern": "Ein el-Qudeirat (or Ein Qedeis), Sinai, Egypt",
+    "meaning": "Kadesh \"holy\"; En-mishpat \"spring of judgement\"",
+    "events": [
+     {
+      "ref": "Gen 14:7",
+      "text": "The four kings turn back to En-mishpat (Kadesh) and strike the land of the Amalekites."
+     },
+     {
+      "ref": "Gen 16:14",
+      "text": "Beer-lahai-roi lies between Kadesh and Bered."
+     },
+     {
+      "ref": "Gen 20:1",
+      "text": "Abraham lives for a time between Kadesh and Shur."
+     }
+    ]
+   },
+   {
+    "id": "elparan",
+    "name": "El-paran",
+    "modern": "Probably Elath, near Eilat/Aqaba, at the head of the Gulf of Aqaba",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:6",
+      "text": "The kings strike the Horites of Seir as far as El-paran, on the edge of the wilderness."
+     }
+    ]
+   },
+   {
+    "id": "gaza",
+    "name": "Gaza",
+    "modern": "Gaza",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:19",
+      "text": "Gaza marks the southwestern corner of the land of the Canaanites."
+     }
+    ]
+   },
+   {
+    "id": "sodom",
+    "name": "Sodom",
+    "modern": "Bab edh-Dhra, Jordan? (others: Tall el-Hammam, NE of the Dead Sea)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 13:10-13",
+      "text": "Lot chooses the well-watered Jordan valley and moves his tent as far as Sodom, whose men are very wicked."
+     },
+     {
+      "ref": "Gen 14:11-12",
+      "text": "The four kings plunder Sodom and take Lot captive."
+     },
+     {
+      "ref": "Gen 14:21-24",
+      "text": "Abram refuses to keep any of the goods offered by the king of Sodom."
+     },
+     {
+      "ref": "Gen 18:20-33",
+      "text": "Abraham pleads with the LORD for Sodom: it will be spared for ten righteous."
+     },
+     {
+      "ref": "Gen 19:1-26",
+      "text": "Two angels lead Lot out; the LORD rains sulfur and fire; Lot's wife looks back."
+     },
+     {
+      "ref": "Gen 19:27-29",
+      "text": "From the hills Abraham sees the smoke rising; God remembers Abraham and saves Lot."
+     }
+    ]
+   },
+   {
+    "id": "gomorrah",
+    "name": "Gomorrah",
+    "modern": "Unknown; some place it at Numeira, Jordan, south of Bab edh-Dhra",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:2,10",
+      "text": "The king of Gomorrah joins the revolt and flees in the battle of Siddim."
+     },
+     {
+      "ref": "Gen 18:20",
+      "text": "The outcry against Sodom and Gomorrah is great and their sin very grave."
+     },
+     {
+      "ref": "Gen 19:24-25",
+      "text": "The LORD rains sulfur and fire on Sodom and Gomorrah."
+     }
+    ]
+   },
+   {
+    "id": "zoar",
+    "name": "Zoar",
+    "modern": "Near es-Safi (Ghor es-Safi), Jordan, southeast of the Dead Sea",
+    "meaning": "\"small\" (Gen 19:20-22)",
+    "events": [
+     {
+      "ref": "Gen 14:2",
+      "text": "Bela, that is Zoar, is one of the five cities that rebel."
+     },
+     {
+      "ref": "Gen 19:18-23",
+      "text": "Lot asks to flee to this small town, and it is spared; the sun rises as he arrives."
+     },
+     {
+      "ref": "Gen 19:30",
+      "text": "Afraid to stay in Zoar, Lot goes up to live in a cave in the hills with his two daughters."
+     }
+    ]
+   },
+   {
+    "id": "siddim",
+    "name": "Valley of Siddim",
+    "modern": "Southern Dead Sea area, Israel/Jordan; its exact place is unknown",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:3",
+      "text": "The five kings of the plain gather in the Valley of Siddim, \"that is, the Salt Sea\"."
+     },
+     {
+      "ref": "Gen 14:8-10",
+      "text": "They are routed; the valley is full of bitumen pits, and the kings of Sodom and Gomorrah fall into them as they flee."
+     }
+    ]
+   },
+   {
+    "id": "engedi",
+    "name": "En-gedi (Hazazon-tamar)",
+    "modern": "Ein Gedi, Israel, on the west shore of the Dead Sea",
+    "meaning": "\"spring of the young goat\"",
+    "events": [
+     {
+      "ref": "Gen 14:7",
+      "text": "The four kings strike the Amorites who live in Hazazon-tamar."
+     },
+     {
+      "ref": "2 Chr 20:2",
+      "text": "Hazazon-tamar is identified with En-gedi."
+     }
+    ]
+   },
+   {
+    "id": "karnaim",
+    "name": "Ashteroth-karnaim",
+    "modern": "Tell Ashtara / Sheikh Sa'd, southern Syria (Bashan)",
+    "meaning": "\"Ashtoreth of the two horns\"",
+    "events": [
+     {
+      "ref": "Gen 14:5",
+      "text": "Chedorlaomer and the kings with him defeat the Rephaim at Ashteroth-karnaim."
+     }
+    ]
+   },
+   {
+    "id": "ham",
+    "name": "Ham",
+    "modern": "Ham, near Irbid, northern Jordan",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:5",
+      "text": "The invading kings defeat the Zuzim in Ham."
+     }
+    ]
+   },
+   {
+    "id": "kiriathaim",
+    "name": "Shaveh-kiriathaim",
+    "modern": "Uncertain; perhaps Khirbet el-Qureiyat, Jordan, north of the Arnon",
+    "meaning": "Kiriathaim \"two cities\"",
+    "events": [
+     {
+      "ref": "Gen 14:5",
+      "text": "The invading kings defeat the Emim in the plain of Kiriathaim."
+     }
+    ]
+   },
+   {
+    "id": "dan",
+    "name": "Dan (Laish)",
+    "modern": "Tel Dan, northern Israel",
+    "meaning": "\"judge\"",
+    "events": [
+     {
+      "ref": "Gen 14:14",
+      "text": "Abram and his 318 trained men overtake the kings at Dan, then called Laish (renamed in Judg 18:29)."
+     }
+    ]
+   },
+   {
+    "id": "dothan",
+    "name": "Dothan",
+    "modern": "Tel Dothan, West Bank, north of Shechem",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 37:17",
+      "text": "Joseph finds his brothers pasturing the flocks at Dothan."
+     },
+     {
+      "ref": "Gen 37:18-28",
+      "text": "They throw him into a pit and sell him for twenty shekels of silver to a caravan bound for Egypt."
+     },
+     {
+      "ref": "2 Kgs 6:13-17",
+      "text": "Much later, at Dothan, Elisha's servant sees the hills full of horses and chariots of fire."
+     }
+    ]
+   },
+   {
+    "id": "mizpah",
+    "name": "Galeed (Mizpah)",
+    "modern": "Unknown; in the hills of Gilead, Jordan",
+    "meaning": "Galeed \"heap of witness\"; Mizpah \"watchtower\"",
+    "events": [
+     {
+      "ref": "Gen 31:22-25",
+      "text": "Laban pursues Jacob for seven days and overtakes him in the hill country of Gilead."
+     },
+     {
+      "ref": "Gen 31:44-49",
+      "text": "They make a covenant and raise a heap of stones: \"The LORD watch between you and me.\""
+     },
+     {
+      "ref": "Gen 31:55",
+      "text": "Laban kisses his grandchildren and daughters, blesses them and goes home."
+     }
+    ]
+   },
+   {
+    "id": "mahanaim",
+    "name": "Mahanaim",
+    "modern": "Tell edh-Dhahab el-Gharbi, Jordan (Jabbok valley)",
+    "meaning": "\"two camps\"",
+    "events": [
+     {
+      "ref": "Gen 32:1-2",
+      "text": "The angels of God meet Jacob; he calls the place Mahanaim."
+     },
+     {
+      "ref": "Gen 32:3-21",
+      "text": "Jacob sends messengers and gifts ahead to Esau, divides his camp in two and prays."
+     },
+     {
+      "ref": "2 Sam 17:24",
+      "text": "Much later, David takes refuge at Mahanaim when Absalom rebels."
+     }
+    ]
+   },
+   {
+    "id": "penuel",
+    "name": "Penuel (Peniel)",
+    "modern": "Tell edh-Dhahab esh-Sharqi, Jordan",
+    "meaning": "\"face of God\" (Gen 32:30)",
+    "events": [
+     {
+      "ref": "Gen 32:22-32",
+      "text": "At the ford of the Jabbok Jacob wrestles until dawn; he is named Israel and limps away."
+     },
+     {
+      "ref": "Gen 33:1-4",
+      "text": "Next morning Esau comes with 400 men, runs to meet Jacob and embraces him."
+     }
+    ]
+   },
+   {
+    "id": "succoth",
+    "name": "Succoth",
+    "modern": "Tell Deir Alla, Jordan",
+    "meaning": "\"booths\"",
+    "events": [
+     {
+      "ref": "Gen 33:17",
+      "text": "Jacob builds a house and makes booths for his livestock; so the place is called Succoth."
+     }
+    ]
+   },
+   {
+    "id": "timnah",
+    "name": "Timnah",
+    "modern": "Tel Batash, Israel; others prefer a hill town near Adullam",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 38:12-19",
+      "text": "Judah goes up to Timnah to shear his sheep; Tamar meets him on the way, at Enaim."
+     }
+    ]
+   },
+   {
+    "id": "adullam",
+    "name": "Adullam",
+    "modern": "Khirbet esh-Sheikh Madhkur, Israel (Shephelah)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 38:1-2",
+      "text": "Judah leaves his brothers, stays with Hirah the Adullamite and marries a Canaanite woman."
+     },
+     {
+      "ref": "1 Sam 22:1",
+      "text": "Much later, David hides in the cave of Adullam."
+     }
+    ]
+   },
+   {
+    "id": "atad",
+    "name": "Atad (Abel-mizraim)",
+    "modern": "Unknown; \"beyond the Jordan\", perhaps near Jericho",
+    "meaning": "Abel-mizraim \"mourning of Egypt\"",
+    "events": [
+     {
+      "ref": "Gen 50:10-11",
+      "text": "Jacob's funeral procession mourns seven days at the threshing floor of Atad; the Canaanites call it Abel-mizraim."
+     }
+    ]
+   },
+   {
+    "id": "bozrah",
+    "name": "Bozrah",
+    "modern": "Buseirah, Jordan (Edom)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 36:33",
+      "text": "Jobab son of Zerah of Bozrah reigns as one of the early kings of Edom."
+     },
+     {
+      "ref": "Isa 63:1",
+      "text": "Isaiah sees one coming from Edom, \"in crimsoned garments from Bozrah\"."
+     }
+    ]
+   },
+   {
+    "id": "shinar",
+    "name": "Shinar",
+    "modern": "Southern Mesopotamia (Babylonia), Iraq",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:10",
+      "text": "Babel, Erech and Accad lie in the land of Shinar, the start of Nimrod's kingdom."
+     },
+     {
+      "ref": "Gen 11:2",
+      "text": "Migrating people find a plain in Shinar and settle there."
+     },
+     {
+      "ref": "Gen 14:1",
+      "text": "Amraphel king of Shinar is one of the four invading kings."
+     }
+    ]
+   },
+   {
+    "id": "paddan",
+    "name": "Paddan-aram",
+    "modern": "The Harran plain on the upper Euphrates and Balikh, Turkey/Syria",
+    "meaning": "\"field\" or \"plain of Aram\"",
+    "events": [
+     {
+      "ref": "Gen 25:20",
+      "text": "Isaac marries Rebekah, daughter of Bethuel the Aramean of Paddan-aram."
+     },
+     {
+      "ref": "Gen 28:2-7",
+      "text": "Isaac sends Jacob to Paddan-aram to take a wife from Laban's daughters."
+     },
+     {
+      "ref": "Gen 31:18",
+      "text": "Jacob drives off all the livestock he had gained in Paddan-aram."
+     },
+     {
+      "ref": "Gen 35:9",
+      "text": "God appears to Jacob again after he comes from Paddan-aram."
+     },
+     {
+      "ref": "Gen 35:26",
+      "text": "Jacob's sons born in Paddan-aram are listed."
+     },
+     {
+      "ref": "Gen 46:15",
+      "text": "Leah bore Jacob his sons and Dinah in Paddan-aram."
+     }
+    ]
+   },
+   {
+    "id": "canaan",
+    "name": "Canaan",
+    "modern": "Israel, the Palestinian territories and coastal Lebanon (west of the Jordan)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:15-19",
+      "text": "The sons of Canaan and the borders of their land, from Sidon to Gaza and the cities of the plain."
+     },
+     {
+      "ref": "Gen 12:5-7",
+      "text": "Abram comes into Canaan, and the LORD says: \"To your offspring I will give this land.\""
+     },
+     {
+      "ref": "Gen 17:8",
+      "text": "God promises all the land of Canaan to Abraham's offspring as an everlasting possession."
+     },
+     {
+      "ref": "Gen 42:5",
+      "text": "Famine reaches Canaan, and Jacob's sons go down to Egypt to buy grain."
+     },
+     {
+      "ref": "Gen 50:13",
+      "text": "Jacob is carried back to Canaan to be buried."
+     }
+    ]
+   },
+   {
+    "id": "egypt",
+    "name": "Egypt",
+    "modern": "Egypt (the Nile valley and delta)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 12:10-20",
+      "text": "In a famine Abram goes down to Egypt; Sarai is taken to Pharaoh's house until plagues come."
+     },
+     {
+      "ref": "Gen 39:1-6",
+      "text": "Sold as a slave, Joseph prospers in Potiphar's house because the LORD is with him."
+     },
+     {
+      "ref": "Gen 41:37-46",
+      "text": "At 30, Joseph is set over all the land of Egypt."
+     },
+     {
+      "ref": "Gen 42:1-3",
+      "text": "Ten of Joseph's brothers go down to Egypt to buy grain."
+     },
+     {
+      "ref": "Gen 45:1-15",
+      "text": "Joseph makes himself known to his brothers: \"God sent me before you to preserve life.\""
+     },
+     {
+      "ref": "Gen 50:22-26",
+      "text": "Joseph dies at 110 and is placed in a coffin in Egypt, asking that his bones be taken up."
+     }
+    ]
+   },
+   {
+    "id": "goshen",
+    "name": "Goshen",
+    "modern": "Wadi Tumilat and the eastern Nile delta, Egypt",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 45:10",
+      "text": "Joseph invites his father to live in the land of Goshen, near him."
+     },
+     {
+      "ref": "Gen 46:28-34",
+      "text": "Joseph meets Jacob in Goshen and weeps on his neck a long time."
+     },
+     {
+      "ref": "Gen 47:1-6",
+      "text": "Pharaoh lets the shepherd family settle in Goshen."
+     },
+     {
+      "ref": "Gen 47:27",
+      "text": "Israel lives in Goshen, gains possessions and multiplies greatly."
+     }
+    ]
+   },
+   {
+    "id": "assyria",
+    "name": "Assyria",
+    "modern": "Northern Iraq, on the upper Tigris",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 2:14",
+      "text": "The Tigris, a river of Eden, flows east of Assyria."
+     },
+     {
+      "ref": "Gen 10:11",
+      "text": "Nimrod goes into Assyria and builds Nineveh."
+     },
+     {
+      "ref": "Gen 25:18",
+      "text": "Ishmael's descendants live from Havilah to Shur, in the direction of Assyria."
+     }
+    ]
+   },
+   {
+    "id": "elam",
+    "name": "Elam",
+    "modern": "Khuzestan, southwest Iran",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:22",
+      "text": "Elam is the first son of Shem."
+     },
+     {
+      "ref": "Gen 14:1,9",
+      "text": "Chedorlaomer king of Elam leads the four kings against the cities of the plain."
+     }
+    ]
+   },
+   {
+    "id": "urartu",
+    "name": "Land of Ararat (Urartu)",
+    "modern": "Armenian highlands: eastern Turkey, Armenia and northwest Iran",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 8:4",
+      "text": "The ark rests on \"the mountains of Ararat\" — a land, called Urartu in Assyrian records."
+     },
+     {
+      "ref": "2 Kgs 19:37",
+      "text": "Sennacherib's sons kill him and escape to the land of Ararat."
+     }
+    ]
+   },
+   {
+    "id": "aram",
+    "name": "Aram",
+    "modern": "Syria and the upper Euphrates",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:22-23",
+      "text": "Aram is a son of Shem, father of the Arameans."
+     },
+     {
+      "ref": "Gen 25:20",
+      "text": "Rebekah is the daughter of Bethuel the Aramean and sister of Laban the Aramean."
+     },
+     {
+      "ref": "Deut 26:5",
+      "text": "Israel would confess: \"A wandering Aramean was my father.\""
+     }
+    ]
+   },
+   {
+    "id": "negev",
+    "name": "Negev",
+    "modern": "The Negev, southern Israel",
+    "meaning": "\"dry land\", \"the south\"",
+    "events": [
+     {
+      "ref": "Gen 12:9",
+      "text": "Abram journeys on, still going toward the Negev."
+     },
+     {
+      "ref": "Gen 13:1-3",
+      "text": "Rich in livestock, silver and gold, Abram comes up from Egypt into the Negev."
+     },
+     {
+      "ref": "Gen 20:1",
+      "text": "Abraham journeys into the Negev and stays in Gerar."
+     },
+     {
+      "ref": "Gen 24:62",
+      "text": "Isaac is living in the Negev when Rebekah arrives."
+     }
+    ]
+   },
+   {
+    "id": "shur",
+    "name": "Wilderness of Shur",
+    "modern": "Northern Sinai, east of the Nile delta, Egypt",
+    "meaning": "\"wall\"",
+    "events": [
+     {
+      "ref": "Gen 16:7",
+      "text": "The angel finds Hagar at a spring on the way to Shur."
+     },
+     {
+      "ref": "Gen 20:1",
+      "text": "Abraham lives between Kadesh and Shur."
+     },
+     {
+      "ref": "Gen 25:18",
+      "text": "Ishmael's descendants live as far as Shur, opposite Egypt."
+     },
+     {
+      "ref": "Exod 15:22",
+      "text": "After the Red Sea, Israel goes into the wilderness of Shur."
+     }
+    ]
+   },
+   {
+    "id": "paran",
+    "name": "Wilderness of Paran",
+    "modern": "East-central Sinai and the Negev highlands",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 14:6",
+      "text": "El-paran lies on the edge of the wilderness."
+     },
+     {
+      "ref": "Gen 21:20-21",
+      "text": "Ishmael grows up in the wilderness of Paran as an archer; his mother finds him an Egyptian wife."
+     },
+     {
+      "ref": "Num 10:12",
+      "text": "Israel later camps in the wilderness of Paran on the way from Sinai."
+     }
+    ]
+   },
+   {
+    "id": "seir",
+    "name": "Mount Seir",
+    "modern": "Edom: the highlands east of the Arabah, southern Jordan",
+    "meaning": "\"hairy\", \"wooded\"",
+    "events": [
+     {
+      "ref": "Gen 14:6",
+      "text": "The kings strike the Horites in their hill country of Seir."
+     },
+     {
+      "ref": "Gen 32:3",
+      "text": "Jacob sends messengers to Esau in the land of Seir, the country of Edom."
+     },
+     {
+      "ref": "Gen 33:14-16",
+      "text": "Jacob says he will follow slowly to Seir; Esau returns there."
+     },
+     {
+      "ref": "Gen 36:8-9",
+      "text": "Esau, that is Edom, settles in the hill country of Seir."
+     }
+    ]
+   },
+   {
+    "id": "gilead",
+    "name": "Gilead",
+    "modern": "The hills east of the Jordan, northern Jordan",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 31:21-25",
+      "text": "Jacob crosses the Euphrates toward the hill country of Gilead, where Laban overtakes him."
+     },
+     {
+      "ref": "Gen 37:25",
+      "text": "An Ishmaelite caravan comes from Gilead with spices, balm and myrrh on its way to Egypt."
+     }
+    ]
+   },
+   {
+    "id": "eden",
+    "name": "Eden?",
+    "modern": "Unknown. Gen 2 names the Tigris and Euphrates, so many maps place it in southern Mesopotamia; others in the Armenian highlands",
+    "meaning": "\"delight\"",
+    "events": [
+     {
+      "ref": "Gen 2:8-9",
+      "text": "The LORD God plants a garden in Eden, in the east, and puts the man there."
+     },
+     {
+      "ref": "Gen 2:10-14",
+      "text": "A river flows out of Eden and divides into four: Pishon, Gihon, Tigris and Euphrates."
+     },
+     {
+      "ref": "Gen 3:23-24",
+      "text": "The man and the woman are sent out of the garden; cherubim guard the way to the tree of life."
+     }
+    ]
+   },
+   {
+    "id": "kittim",
+    "name": "Kittim (Cyprus)",
+    "modern": "Cyprus (named after Kition, modern Larnaca)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gen 10:4",
+      "text": "Kittim is one of the sons of Javan, among the coastland peoples."
+     },
+     {
+      "ref": "Jer 2:10",
+      "text": "Jeremiah tells Israel to cross over to the coasts of Kittim and look."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "id": "noah",
+    "name": "After the Flood",
+    "ref": "Gen 8:4; 11:2",
+    "steps": [
+     {
+      "site": "ararat",
+      "ref": "Gen 8:4,18-19",
+      "text": "The ark rests on \"the mountains of Ararat\", the land of Urartu, not one named peak; Noah, his family and the animals come out."
+     },
+     {
+      "site": "babel",
+      "ref": "Gen 11:2",
+      "text": "Their descendants find a plain in the land of Shinar and settle there. The Bible gives no road; the map follows the Tigris down."
+     }
+    ]
+   },
+   {
+    "id": "terah",
+    "name": "Terah's family leaves Ur",
+    "ref": "Gen 11:31-32",
+    "steps": [
+     {
+      "site": "ur",
+      "ref": "Gen 11:31",
+      "text": "Terah takes Abram, Sarai and Lot and leaves Ur of the Chaldeans to go to the land of Canaan."
+     },
+     {
+      "site": "harran",
+      "ref": "Gen 11:31-32",
+      "text": "The Bible does not give the road; the usual route went up the Euphrates. They settle in Haran, and Terah dies there at 205."
+     }
+    ]
+   },
+   {
+    "id": "abram",
+    "name": "Abram's call and journey",
+    "ref": "Gen 12–13",
+    "steps": [
+     {
+      "site": "harran",
+      "ref": "Gen 12:1-5",
+      "text": "The LORD calls Abram to a land He will show him; at 75 he leaves with Sarai and Lot (c. 2091 BC; many scholars date the patriarchs later, c. 1900–1700 BC)."
+     },
+     {
+      "site": "damascus",
+      "ref": "Gen 12:5; 15:2",
+      "text": "The Bible does not name his road; the usual caravan route from Haran to Canaan ran by Aleppo and Damascus. His servant Eliezer was \"of Damascus\"."
+     },
+     {
+      "site": "shechem",
+      "ref": "Gen 12:6-7",
+      "text": "At the oak of Moreh the LORD appears: \"To your offspring I will give this land.\" Abram builds an altar."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gen 12:8-9",
+      "text": "Between Bethel and Ai he pitches his tent, builds an altar and calls on the LORD, then moves on toward the Negev."
+     },
+     {
+      "site": "memphis",
+      "ref": "Gen 12:10-20",
+      "text": "Famine drives Abram to Egypt; Sarai is taken to Pharaoh's house. The city is not named; the map uses Memphis."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gen 13:1-12",
+      "text": "Back at the altar between Bethel and Ai, Abram and Lot part ways; Lot chooses the Jordan valley."
+     },
+     {
+      "site": "mamre",
+      "ref": "Gen 13:14-18",
+      "text": "God promises Abram all the land he can see; Abram settles by the oaks of Mamre at Hebron and builds an altar."
+     }
+    ]
+   },
+   {
+    "id": "kings",
+    "name": "The war of the kings",
+    "ref": "Gen 14:1-24",
+    "steps": [
+     {
+      "site": "karnaim",
+      "ref": "Gen 14:4-5",
+      "text": "After the five cities rebel, Chedorlaomer and his allies march south and defeat the Rephaim at Ashteroth-karnaim."
+     },
+     {
+      "site": "ham",
+      "ref": "Gen 14:5",
+      "text": "They defeat the Zuzim in Ham."
+     },
+     {
+      "site": "kiriathaim",
+      "ref": "Gen 14:5",
+      "text": "They defeat the Emim in Shaveh-kiriathaim."
+     },
+     {
+      "site": "elparan",
+      "ref": "Gen 14:6",
+      "text": "They strike the Horites of Seir as far as El-paran, on the edge of the wilderness."
+     },
+     {
+      "site": "kadesh",
+      "ref": "Gen 14:7",
+      "text": "They turn back to En-mishpat (Kadesh) and strike the country of the Amalekites."
+     },
+     {
+      "site": "engedi",
+      "ref": "Gen 14:7",
+      "text": "They defeat the Amorites who live in Hazazon-tamar (En-gedi)."
+     },
+     {
+      "site": "siddim",
+      "ref": "Gen 14:8-12",
+      "text": "The five kings are routed in the Valley of Siddim; Sodom is plundered and Lot taken captive."
+     },
+     {
+      "site": "dan",
+      "ref": "Gen 14:13-15",
+      "text": "Abram takes 318 trained men and overtakes the kings at Dan (then Laish; Judg 18:29), attacking by night."
+     },
+     {
+      "site": "hobah",
+      "ref": "Gen 14:15-16",
+      "text": "He pursues them to Hobah, north of Damascus, and brings back Lot, the women, the people and the goods."
+     },
+     {
+      "site": "salem",
+      "ref": "Gen 14:17-20",
+      "text": "Melchizedek, king of Salem and priest of God Most High, blesses Abram; Abram gives him a tenth of everything."
+     }
+    ]
+   },
+   {
+    "id": "abraham",
+    "name": "Abraham's later years",
+    "ref": "Gen 18–23",
+    "steps": [
+     {
+      "site": "mamre",
+      "ref": "Gen 18:1-15",
+      "text": "At the oaks of Mamre the LORD promises that Sarah will have a son within a year."
+     },
+     {
+      "site": "gerar",
+      "ref": "Gen 20",
+      "text": "Abraham moves to Gerar and says Sarah is his sister; God protects her and warns Abimelech in a dream."
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gen 21:22-34",
+      "text": "At Beersheba Abraham makes a covenant with Abimelech over a well and calls on the Everlasting God."
+     },
+     {
+      "site": "salem",
+      "ref": "Gen 22:1-14; 2 Chr 3:1",
+      "text": "God tests Abraham on a mountain in the land of Moriah and provides a ram; Moriah is later the temple hill in Jerusalem."
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gen 22:19",
+      "text": "Abraham returns and lives at Beersheba."
+     },
+     {
+      "site": "hebron",
+      "ref": "Gen 23",
+      "text": "Sarah dies at Hebron; Abraham buys the cave of Machpelah, his first piece of the promised land."
+     }
+    ]
+   },
+   {
+    "id": "hagar",
+    "name": "Hagar's two flights",
+    "ref": "Gen 16; 21:8-21",
+    "steps": [
+     {
+      "site": "mamre",
+      "ref": "Gen 16:1-6",
+      "text": "Sarai gives Hagar to Abram; when Hagar conceives and Sarai treats her harshly, she flees. Abram was then at Mamre (13:18)."
+     },
+     {
+      "site": "lahairoi",
+      "ref": "Gen 16:7-14",
+      "text": "The angel of the LORD finds her at a spring on the way to Shur and promises a son, Ishmael; the well is named Beer-lahai-roi."
+     },
+     {
+      "site": "mamre",
+      "ref": "Gen 16:9,15-16",
+      "text": "Hagar goes back and bears Ishmael; Abram is 86."
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gen 21:8-14",
+      "text": "After Isaac is weaned, Abraham sends Hagar and Ishmael away with bread and water; she wanders in the wilderness of Beersheba."
+     },
+     {
+      "site": "paran",
+      "ref": "Gen 21:15-21",
+      "text": "God hears the boy and shows Hagar a well; Ishmael grows up in the wilderness of Paran."
+     }
+    ]
+   },
+   {
+    "id": "servant",
+    "name": "A wife for Isaac",
+    "ref": "Gen 24",
+    "steps": [
+     {
+      "site": "beersheba",
+      "ref": "Gen 24:1-10",
+      "text": "Abraham, now old (likely at Beersheba or Hebron; 22:19; 23:2), sends his servant to his kin with ten camels."
+     },
+     {
+      "site": "harran",
+      "ref": "Gen 24:10-61",
+      "text": "At a well by the city of Nahor in Aram-naharaim (mapped at Haran), Rebekah waters his camels and agrees to go."
+     },
+     {
+      "site": "lahairoi",
+      "ref": "Gen 24:62-67",
+      "text": "Isaac, back from Beer-lahai-roi, meets Rebekah in the field; she becomes his wife and he loves her."
+     }
+    ]
+   },
+   {
+    "id": "isaac",
+    "name": "Isaac in the Negev",
+    "ref": "Gen 25:11; 26",
+    "steps": [
+     {
+      "site": "lahairoi",
+      "ref": "Gen 25:11",
+      "text": "After Abraham's death God blesses Isaac, who lives near Beer-lahai-roi."
+     },
+     {
+      "site": "gerar",
+      "ref": "Gen 26:1-16",
+      "text": "In a famine the LORD tells Isaac not to go to Egypt; he stays in Gerar, reaps a hundredfold and is sent away."
+     },
+     {
+      "site": "rehoboth",
+      "ref": "Gen 26:17-22",
+      "text": "After quarrels over the wells Esek and Sitnah, Isaac digs Rehoboth: \"The LORD has made room for us.\""
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gen 26:23-33",
+      "text": "The LORD appears to Isaac at Beersheba; he builds an altar and makes peace with Abimelech."
+     }
+    ]
+   },
+   {
+    "id": "jacob",
+    "name": "Jacob's flight and return",
+    "ref": "Gen 28–35",
+    "steps": [
+     {
+      "site": "beersheba",
+      "ref": "Gen 27:41-28:5,10",
+      "text": "Fleeing Esau's anger, Jacob leaves Beersheba for Paddan-aram to find a wife among Laban's daughters."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gen 28:11-22",
+      "text": "He dreams of a stairway to heaven; God renews the promise, and Jacob calls the place Bethel."
+     },
+     {
+      "site": "harran",
+      "ref": "Gen 29:1-31:21",
+      "text": "The Bible does not give the road. In Haran Jacob serves Laban twenty years, marries Leah and Rachel and gains flocks."
+     },
+     {
+      "site": "mizpah",
+      "ref": "Gen 31:21-55",
+      "text": "Jacob crosses the Euphrates (route not given) toward Gilead; Laban overtakes him, and they make a covenant at Galeed (Mizpah)."
+     },
+     {
+      "site": "mahanaim",
+      "ref": "Gen 32:1-21",
+      "text": "Angels meet Jacob at Mahanaim; he sends gifts ahead to Esau and prays."
+     },
+     {
+      "site": "penuel",
+      "ref": "Gen 32:22-32",
+      "text": "At the Jabbok Jacob wrestles until dawn and is named Israel; he calls the place Peniel."
+     },
+     {
+      "site": "succoth",
+      "ref": "Gen 33:1-17",
+      "text": "Esau runs to embrace him; then Jacob goes to Succoth and builds a house and booths."
+     },
+     {
+      "site": "shechem",
+      "ref": "Gen 33:18-34:31",
+      "text": "Jacob buys land at Shechem and builds an altar; after Dinah is violated, Simeon and Levi kill the men of the city."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gen 35:1-15",
+      "text": "Jacob buries the foreign gods and goes up to Bethel; God confirms his name Israel and the promise."
+     },
+     {
+      "site": "bethlehem",
+      "ref": "Gen 35:16-20",
+      "text": "On the way to Ephrath (Bethlehem) Rachel dies giving birth to Benjamin."
+     },
+     {
+      "site": "hebron",
+      "ref": "Gen 35:27-29",
+      "text": "Jacob comes home to Isaac at Mamre, at Hebron; Isaac dies at 180, and Esau and Jacob bury him."
+     }
+    ]
+   },
+   {
+    "id": "joseph",
+    "name": "Joseph sold into Egypt",
+    "ref": "Gen 37; 39:1; 41:45",
+    "steps": [
+     {
+      "site": "hebron",
+      "ref": "Gen 37:12-14",
+      "text": "Jacob sends Joseph from the valley of Hebron to see how his brothers and the flocks are doing."
+     },
+     {
+      "site": "shechem",
+      "ref": "Gen 37:14-17",
+      "text": "Joseph wanders near Shechem until a man tells him the brothers have gone to Dothan."
+     },
+     {
+      "site": "dothan",
+      "ref": "Gen 37:18-28",
+      "text": "The brothers throw him into a pit and sell him for twenty shekels of silver to a caravan going down to Egypt."
+     },
+     {
+      "site": "on",
+      "ref": "Gen 37:36; 39:1; 41:45",
+      "text": "Sold to Potiphar, Joseph later rises to rule Egypt and marries the daughter of On's priest. The caravan road is not given."
+     }
+    ]
+   },
+   {
+    "id": "toegypt",
+    "name": "Jacob's family goes down to Egypt",
+    "ref": "Gen 46–50",
+    "steps": [
+     {
+      "site": "hebron",
+      "ref": "Gen 45:25-46:1",
+      "text": "Told that Joseph is alive, Jacob sets out with all he has: \"I will go and see him before I die.\""
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gen 46:1-7",
+      "text": "At Beersheba God tells Israel not to fear going down to Egypt; the house of Jacob that came into Egypt numbered seventy (46:27)."
+     },
+     {
+      "site": "rameses",
+      "ref": "Gen 46:28-47:12,27",
+      "text": "Joseph meets his father in Goshen and settles the family in the land of Rameses (c. 1876 BC)."
+     },
+     {
+      "site": "atad",
+      "ref": "Gen 50:7-11",
+      "text": "After Jacob dies in Egypt, a great procession mourns him seven days at Atad, beyond the Jordan."
+     },
+     {
+      "site": "hebron",
+      "ref": "Gen 50:12-13",
+      "text": "His sons bury him in the cave of Machpelah, as he had asked."
+     }
+    ]
+   }
+  ]
+ },
+ "pt": {
+  "sites": [
+   {
+    "id": "ur",
+    "name": "Ur dos caldeus",
+    "modern": "Tell el-Muqayyar, Iraque; alguns a situam em Şanlıurfa, Turquia",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 11:28",
+      "text": "Harã, irmão de Abrão, morre em Ur, sua terra natal, ainda em vida de Terá, seu pai."
+     },
+     {
+      "ref": "Gn 11:31",
+      "text": "Terá toma Abrão, Sarai e Ló e sai de Ur rumo a Canaã, mas eles ficam em Harã."
+     },
+     {
+      "ref": "Gn 15:7",
+      "text": "O SENHOR diz a Abrão: \"Eu sou o SENHOR que te tirei de Ur dos caldeus.\""
+     },
+     {
+      "ref": "Js 24:2",
+      "text": "Josué lembra que a família de Terá morava além do Eufrates e servia a outros deuses."
+     },
+     {
+      "ref": "Ne 9:7",
+      "text": "Os levitas louvam a Deus, que escolheu Abrão e o tirou de Ur dos caldeus."
+     },
+     {
+      "ref": "At 7:2-4",
+      "text": "Estêvão diz que Deus apareceu a Abraão na Mesopotâmia, antes de ele morar em Harã."
+     }
+    ]
+   },
+   {
+    "id": "urfa",
+    "name": "Urfa (\"Ur\" do norte)",
+    "modern": "Şanlıurfa, Turquia",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 11:28,31",
+      "text": "Alguns leem Ur como uma cidade perto de Harã; uma tradição local judaica e islâmica põe aqui o nascimento de Abraão."
+     },
+     {
+      "ref": "",
+      "text": "A maioria dos estudiosos prefere a Ur do sul do Iraque, na terra que mais tarde foi dos caldeus."
+     }
+    ]
+   },
+   {
+    "id": "harran",
+    "name": "Harã",
+    "modern": "Harran, Turquia (província de Şanlıurfa)",
+    "meaning": "\"estrada\" ou \"rota de caravanas\" (acádio harranu)",
+    "events": [
+     {
+      "ref": "Gn 11:31-32",
+      "text": "A família de Terá se estabelece em Harã, e Terá morre ali."
+     },
+     {
+      "ref": "Gn 12:4-5",
+      "text": "Aos 75 anos, Abrão sai de Harã com Sarai, Ló e tudo o que tinham adquirido ali."
+     },
+     {
+      "ref": "Gn 24:10",
+      "text": "O servo de Abraão chega à Mesopotâmia, à cidade de Naor, para buscar uma esposa para Isaque."
+     },
+     {
+      "ref": "Gn 27:43",
+      "text": "Rebeca manda Jacó fugir de Esaú para a casa de Labão, seu irmão, em Harã."
+     },
+     {
+      "ref": "Gn 29:4-30",
+      "text": "Jacó encontra Raquel junto ao poço e serve a Labão sete anos por Lia e mais sete por Raquel."
+     },
+     {
+      "ref": "Gn 31:17-21",
+      "text": "Depois de vinte anos, Jacó parte às escondidas com as mulheres, os filhos e os rebanhos."
+     }
+    ]
+   },
+   {
+    "id": "babel",
+    "name": "Babel (Babilônia)",
+    "modern": "Babilônia, perto de Hilla, Iraque",
+    "meaning": "Gn 11:9 o liga ao hebraico balal, \"confundir\"; em acádio, \"porta de deus\"",
+    "events": [
+     {
+      "ref": "Gn 10:10",
+      "text": "Babel é a primeira cidade do reino de Ninrode, na terra de Sinear."
+     },
+     {
+      "ref": "Gn 11:1-4",
+      "text": "Os homens se fixam em Sinear e constroem uma cidade e uma torre cujo topo chegasse aos céus."
+     },
+     {
+      "ref": "Gn 11:5-9",
+      "text": "O SENHOR confunde a língua deles e os espalha pela terra; por isso a cidade se chama Babel."
+     }
+    ]
+   },
+   {
+    "id": "erech",
+    "name": "Ereque",
+    "modern": "Uruk (Warka), Iraque",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:10",
+      "text": "Ereque é uma das primeiras cidades do reino de Ninrode em Sinear."
+     },
+     {
+      "ref": "",
+      "text": "Uruk foi uma das cidades mais antigas e maiores da Suméria, onde surge a escrita mais antiga."
+     }
+    ]
+   },
+   {
+    "id": "accad",
+    "name": "Acade",
+    "modern": "Agade, ainda não encontrada; provavelmente perto de Bagdá, Iraque",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:10",
+      "text": "Acade é uma das primeiras cidades do reino de Ninrode em Sinear."
+     },
+     {
+      "ref": "",
+      "text": "Foi a capital de Sargão da Acádia, que formou o primeiro grande império da Mesopotâmia (c. 2300 a.C.)."
+     }
+    ]
+   },
+   {
+    "id": "nineveh",
+    "name": "Nínive",
+    "modern": "Mossul (colinas de Kuyunjik e Nebi Yunus), Iraque",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:11",
+      "text": "De Sinear, Ninrode passa à Assíria e edifica Nínive."
+     },
+     {
+      "ref": "Jn 3:3",
+      "text": "Séculos depois, Jonas prega em Nínive, \"cidade mui importante diante de Deus\"."
+     }
+    ]
+   },
+   {
+    "id": "calah",
+    "name": "Calá",
+    "modern": "Nimrud, Iraque",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:11-12",
+      "text": "Ninrode edifica Calá, e Resém entre Nínive e Calá, \"a grande cidade\"."
+     }
+    ]
+   },
+   {
+    "id": "asshur",
+    "name": "Assur",
+    "modern": "Qal'at Sherqat, Iraque",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:11",
+      "text": "Assur dá nome à terra da Assíria, onde Ninrode edifica suas cidades."
+     },
+     {
+      "ref": "",
+      "text": "A cidade de Assur foi a primeira capital da Assíria, às margens do Tigre."
+     }
+    ]
+   },
+   {
+    "id": "mari",
+    "name": "Mari",
+    "modern": "Tell Hariri, Síria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Não aparece na Bíblia. Seu arquivo real de c. 1800 a.C. mostra nomes e costumes parecidos com os dos patriarcas."
+     },
+     {
+      "ref": "Gn 24:10",
+      "text": "As cartas de Mari citam Harã e uma cidade chamada Nahur; compare com \"a cidade de Naor\"."
+     }
+    ]
+   },
+   {
+    "id": "susa",
+    "name": "Susã",
+    "modern": "Shush, Irã",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:1",
+      "text": "Susã era a principal cidade de Elão, terra do rei Quedorlaomer, chefe dos quatro reis."
+     },
+     {
+      "ref": "Ne 1:1; Et 1:2",
+      "text": "Muito depois, Neemias e Ester vivem na \"cidadela de Susã\", capital persa."
+     }
+    ]
+   },
+   {
+    "id": "carchemish",
+    "name": "Carquêmis",
+    "modern": "Karkamış, na fronteira Turquia–Síria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Um dos principais vaus do Eufrates na estrada de Harã para Canaã; as caravanas que desciam passavam por perto."
+     },
+     {
+      "ref": "Jr 46:2",
+      "text": "Em 605 a.C., Nabucodonosor da Babilônia derrota o exército do faraó Neco em Carquêmis."
+     }
+    ]
+   },
+   {
+    "id": "aleppo",
+    "name": "Alepo",
+    "modern": "Alepo (Halab), Síria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Não aparece na Bíblia. Na época dos patriarcas era Halab, capital do reino de Iamhad, na estrada de Harã a Damasco."
+     }
+    ]
+   },
+   {
+    "id": "hamath",
+    "name": "Hamate",
+    "modern": "Hama, Síria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:18",
+      "text": "Os hamateus aparecem entre os clãs descendentes de Canaã."
+     },
+     {
+      "ref": "Nm 34:8",
+      "text": "A \"entrada de Hamate\" marca depois a fronteira norte da terra prometida."
+     }
+    ]
+   },
+   {
+    "id": "damascus",
+    "name": "Damasco",
+    "modern": "Damasco, Síria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:15",
+      "text": "Abrão persegue os quatro reis até Hobá, além de Damasco."
+     },
+     {
+      "ref": "Gn 15:2",
+      "text": "Antes do nascimento de Isaque, o herdeiro de Abrão é seu servo \"Eliézer de Damasco\"."
+     }
+    ]
+   },
+   {
+    "id": "hobah",
+    "name": "Hobá",
+    "modern": "Desconhecida; ao norte de Damasco, Síria",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:15-16",
+      "text": "Abrão persegue os reis até Hobá, ao norte de Damasco, e traz de volta Ló e todos os bens."
+     }
+    ]
+   },
+   {
+    "id": "sidon",
+    "name": "Sidom",
+    "modern": "Saida, Líbano",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:15",
+      "text": "Sidom é o primogênito de Canaã."
+     },
+     {
+      "ref": "Gn 10:19",
+      "text": "O limite dos cananeus vai de Sidom em direção a Gerar, até Gaza."
+     },
+     {
+      "ref": "Gn 49:13",
+      "text": "Jacó abençoa Zebulom: o seu limite se estenderá até Sidom."
+     }
+    ]
+   },
+   {
+    "id": "hattusa",
+    "name": "Hatusa",
+    "modern": "Boğazkale, Turquia",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:15; 23:3-20",
+      "text": "Hete é filho de Canaã; Abraão compra a caverna de Macpela dos heteus, os filhos de Hete."
+     },
+     {
+      "ref": "",
+      "text": "Hatusa foi a capital do império hitita da Anatólia, mais tardio (c. 1650–1180 a.C.); sua ligação com os filhos de Hete é discutida."
+     }
+    ]
+   },
+   {
+    "id": "ararat",
+    "name": "Monte Ararate",
+    "modern": "Ağrı Dağı, Turquia (5.137 m)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 8:4",
+      "text": "A arca repousa \"sobre os montes de Ararate\": a terra de Urartu, não um pico com nome."
+     },
+     {
+      "ref": "Gn 8:15-20",
+      "text": "Noé, sua família e os animais saem da arca; Noé levanta um altar ao SENHOR."
+     },
+     {
+      "ref": "Gn 9:8-17",
+      "text": "Deus faz aliança com Noé e com todo ser vivente, e o arco nas nuvens é o seu sinal."
+     },
+     {
+      "ref": "",
+      "text": "Desde a Idade Média este pico leva o nome de Ararate; nenhum achado da arca aqui foi confirmado."
+     }
+    ]
+   },
+   {
+    "id": "cudi",
+    "name": "Monte Judi (Cudi Dağı)",
+    "modern": "Cudi Dağı, perto de Cizre, Turquia — onde a arca pousou segundo antigas tradições judaica, siríaca e islâmica",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 8:4",
+      "text": "Os Targuns aramaicos, os cristãos siríacos e o Alcorão (\"al-Judi\") põem o pouso da arca aqui, na terra de Qardu."
+     }
+    ]
+   },
+   {
+    "id": "durupinar",
+    "name": "Sítio de Durupınar",
+    "modern": "Formação de Durupınar, 30 km ao sul do Ararate — uma formação rochosa natural, segundo os geólogos",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "",
+      "text": "Desde 1959 alguns afirmam que esta elevação em forma de barco é a arca; os geólogos a explicam como formação natural."
+     }
+    ]
+   },
+   {
+    "id": "on",
+    "name": "Om (Heliópolis)",
+    "modern": "Tell Hisn, Matariya, Cairo, Egito",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 41:45",
+      "text": "Faraó dá a José por esposa Asenate, filha de Potífera, sacerdote de Om."
+     },
+     {
+      "ref": "Gn 41:50-52",
+      "text": "Manassés e Efraim nascem de José e Asenate antes dos anos de fome."
+     }
+    ]
+   },
+   {
+    "id": "memphis",
+    "name": "Mênfis",
+    "modern": "Mit Rahina, ao sul do Cairo, Egito",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 12:14-20",
+      "text": "Gênesis não diz qual era a cidade de Faraó; Mênfis, a antiga capital, marca a corte onde Sarai foi levada e de onde Abrão foi despedido."
+     },
+     {
+      "ref": "Os 9:6",
+      "text": "Oseias cita Mênfis entre as grandes cidades do Egito."
+     }
+    ]
+   },
+   {
+    "id": "rameses",
+    "name": "Ramessés",
+    "modern": "Qantir / Tell el-Dab'a (antiga Aváris), Egito",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 47:11",
+      "text": "José instala o pai e os irmãos \"na terra de Ramessés\", o melhor do Egito; a região aparece com seu nome posterior."
+     },
+     {
+      "ref": "Êx 1:11; 12:37",
+      "text": "Mais tarde Israel, escravizado, edifica a cidade-celeiro de Ramessés e dali parte no êxodo."
+     }
+    ]
+   },
+   {
+    "id": "shechem",
+    "name": "Siquém",
+    "modern": "Tell Balata, Nablus, Cisjordânia",
+    "meaning": "\"ombro\" (da serra)",
+    "events": [
+     {
+      "ref": "Gn 12:6-7",
+      "text": "Junto ao carvalho de Moré o SENHOR aparece a Abrão e promete a terra; Abrão levanta um altar."
+     },
+     {
+      "ref": "Gn 33:18-20",
+      "text": "Jacó compra um campo perto de Siquém e levanta um altar, El-Elohe-Israel."
+     },
+     {
+      "ref": "Gn 34",
+      "text": "Diná é violentada; Simeão e Levi se vingam matando os homens da cidade."
+     },
+     {
+      "ref": "Gn 35:4",
+      "text": "A casa de Jacó entrega os deuses estranhos, e ele os enterra debaixo do carvalho perto de Siquém."
+     },
+     {
+      "ref": "Gn 37:12-14",
+      "text": "Os irmãos de José apascentam os rebanhos perto de Siquém, e Jacó manda José ver como estão."
+     },
+     {
+      "ref": "Js 24:32",
+      "text": "Os ossos de José, trazidos do Egito, são sepultados em Siquém, no campo que Jacó comprou."
+     }
+    ]
+   },
+   {
+    "id": "bethel",
+    "name": "Betel",
+    "modern": "Beitin, Cisjordânia",
+    "meaning": "\"casa de Deus\"",
+    "events": [
+     {
+      "ref": "Gn 12:8",
+      "text": "Abrão arma sua tenda entre Betel e Ai, levanta um altar e invoca o nome do SENHOR."
+     },
+     {
+      "ref": "Gn 13:3-4",
+      "text": "De volta do Egito, Abrão retorna ao mesmo altar e invoca de novo o SENHOR."
+     },
+     {
+      "ref": "Gn 28:10-22",
+      "text": "Fugindo de Esaú, Jacó sonha com uma escada até o céu; chama Luz de \"Betel\" e faz um voto."
+     },
+     {
+      "ref": "Gn 35:1-15",
+      "text": "Deus manda Jacó voltar a Betel; ele levanta um altar, e Deus confirma o nome Israel e a promessa."
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "name": "Ai",
+    "modern": "et-Tell, Cisjordânia? (outros: Khirbet el-Maqatir)",
+    "meaning": "\"a ruína\"",
+    "events": [
+     {
+      "ref": "Gn 12:8",
+      "text": "Abrão acampa tendo Betel ao ocidente e Ai ao oriente."
+     },
+     {
+      "ref": "Gn 13:3",
+      "text": "Ele volta ao lugar entre Betel e Ai onde antes estivera a sua tenda."
+     }
+    ]
+   },
+   {
+    "id": "salem",
+    "name": "Salém (Jerusalém)",
+    "modern": "Jerusalém",
+    "meaning": "\"paz\"",
+    "events": [
+     {
+      "ref": "Gn 14:18-20",
+      "text": "Melquisedeque, rei de Salém e sacerdote do Deus Altíssimo, traz pão e vinho e abençoa Abrão."
+     },
+     {
+      "ref": "Gn 22:2-14",
+      "text": "Num monte da terra de Moriá Deus prova Abraão, e o SENHOR provê um carneiro no lugar de Isaque."
+     },
+     {
+      "ref": "2Cr 3:1",
+      "text": "Salomão edifica o templo em Jerusalém \"no monte Moriá\"."
+     },
+     {
+      "ref": "Sl 76:2",
+      "text": "Um salmo põe Salém ao lado de Sião como o lugar onde Deus habita."
+     }
+    ]
+   },
+   {
+    "id": "bethlehem",
+    "name": "Belém (Efrata)",
+    "modern": "Belém, Cisjordânia",
+    "meaning": "\"casa do pão\"",
+    "events": [
+     {
+      "ref": "Gn 35:16-20",
+      "text": "A caminho de Efrata, Raquel morre ao dar à luz Benjamim; Jacó levanta uma coluna sobre a sua sepultura."
+     },
+     {
+      "ref": "Gn 48:7",
+      "text": "No Egito, já idoso, Jacó lembra que sepultou Raquel no caminho de Efrata, que é Belém."
+     },
+     {
+      "ref": "Mq 5:2",
+      "text": "Miqueias anuncia que de Belém-Efrata sairá o que há de reinar em Israel."
+     }
+    ]
+   },
+   {
+    "id": "hebron",
+    "name": "Hebrom (Quiriate-Arba)",
+    "modern": "Hebrom (el-Khalil), Cisjordânia; a Caverna dos Patriarcas",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 13:18",
+      "text": "Abrão passa a morar junto aos carvalhais de Manre, em Hebrom, e levanta um altar."
+     },
+     {
+      "ref": "Gn 23",
+      "text": "Sara morre; Abraão compra a caverna de Macpela de Efrom, o heteu, por 400 siclos."
+     },
+     {
+      "ref": "Gn 25:9-10",
+      "text": "Isaque e Ismael sepultam Abraão na caverna de Macpela, junto a Sara."
+     },
+     {
+      "ref": "Gn 35:27-29",
+      "text": "Jacó volta para Isaque em Hebrom; Isaque morre com 180 anos, e Esaú e Jacó o sepultam."
+     },
+     {
+      "ref": "Gn 37:14",
+      "text": "Jacó envia José do vale de Hebrom à procura dos irmãos."
+     },
+     {
+      "ref": "Gn 49:29-32; 50:13",
+      "text": "Jacó pede para ser sepultado em Macpela, e seus filhos o levam do Egito até lá."
+     }
+    ]
+   },
+   {
+    "id": "mamre",
+    "name": "Manre",
+    "modern": "Ramat el-Khalil, ao norte de Hebrom, Cisjordânia",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 13:18",
+      "text": "Abrão muda sua tenda para os carvalhais de Manre e levanta um altar ao SENHOR."
+     },
+     {
+      "ref": "Gn 14:13",
+      "text": "Morando em Manre, Abrão fica sabendo que Ló foi levado cativo."
+     },
+     {
+      "ref": "Gn 18:1-15",
+      "text": "Três visitantes chegam à tenda de Abraão; o SENHOR promete que Sara terá um filho."
+     },
+     {
+      "ref": "Gn 23:17-19",
+      "text": "A caverna de Macpela fica em frente de Manre."
+     }
+    ]
+   },
+   {
+    "id": "beersheba",
+    "name": "Berseba",
+    "modern": "Tel Berseba (Tell es-Seba'), Israel",
+    "meaning": "\"poço do juramento\" ou \"poço dos sete\" (Gn 21:31)",
+    "events": [
+     {
+      "ref": "Gn 21:14",
+      "text": "Despedida por Abraão, Agar anda errante com Ismael no deserto de Berseba."
+     },
+     {
+      "ref": "Gn 21:22-33",
+      "text": "Abraão e Abimeleque fazem aliança por causa de um poço; Abraão planta uma tamargueira e invoca o Deus Eterno."
+     },
+     {
+      "ref": "Gn 22:19",
+      "text": "Depois de Moriá, Abraão passa a habitar em Berseba."
+     },
+     {
+      "ref": "Gn 26:23-33",
+      "text": "O SENHOR aparece a Isaque; ele levanta um altar, faz paz com Abimeleque, e seus servos acham água."
+     },
+     {
+      "ref": "Gn 28:10",
+      "text": "Jacó parte de Berseba e segue para Harã."
+     },
+     {
+      "ref": "Gn 46:1-5",
+      "text": "Israel oferece sacrifícios aqui; Deus lhe diz que não tema descer ao Egito."
+     }
+    ]
+   },
+   {
+    "id": "gerar",
+    "name": "Gerar",
+    "modern": "Tel Haror (Tell Abu Hureira), Israel",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:19",
+      "text": "Gerar fica no limite sul dos cananeus."
+     },
+     {
+      "ref": "Gn 20",
+      "text": "Abraão diz que Sara é sua irmã; Deus adverte o rei Abimeleque em sonho, e ele a devolve."
+     },
+     {
+      "ref": "Gn 26:1-11",
+      "text": "Numa fome, Isaque fica em Gerar e diz o mesmo de Rebeca."
+     },
+     {
+      "ref": "Gn 26:12-22",
+      "text": "Isaque colhe a cem por um; os filisteus o invejam e contendem por seus poços."
+     }
+    ]
+   },
+   {
+    "id": "rehoboth",
+    "name": "Reobote",
+    "modern": "Incerta; muitas vezes situada em Ruheibeh, a sudoeste de Berseba, Israel",
+    "meaning": "\"lugares largos\", \"espaço\"",
+    "events": [
+     {
+      "ref": "Gn 26:22",
+      "text": "Isaque cava um poço pelo qual ninguém contende e o chama Reobote: \"Agora o SENHOR nos deu lugar.\""
+     }
+    ]
+   },
+   {
+    "id": "lahairoi",
+    "name": "Beer-Laai-Roi",
+    "modern": "Desconhecido; no Neguebe, \"entre Cades e Berede\" (Gn 16:14)",
+    "meaning": "\"poço daquele que vive e me vê\"",
+    "events": [
+     {
+      "ref": "Gn 16:7-14",
+      "text": "O Anjo do SENHOR encontra Agar, fugitiva, junto a uma fonte; ela chama a Deus \"Deus que vê\"."
+     },
+     {
+      "ref": "Gn 24:62",
+      "text": "Isaque vinha de Beer-Laai-Roi quando Rebeca chega."
+     },
+     {
+      "ref": "Gn 25:11",
+      "text": "Depois da morte de Abraão, Isaque habita junto a Beer-Laai-Roi."
+     }
+    ]
+   },
+   {
+    "id": "kadesh",
+    "name": "Cades (En-Mispate)",
+    "modern": "Ein el-Qudeirat (ou Ein Qedeis), Sinai, Egito",
+    "meaning": "Cades, \"santo\"; En-Mispate, \"fonte do juízo\"",
+    "events": [
+     {
+      "ref": "Gn 14:7",
+      "text": "Os quatro reis voltam a En-Mispate (Cades) e ferem a terra dos amalequitas."
+     },
+     {
+      "ref": "Gn 16:14",
+      "text": "Beer-Laai-Roi fica entre Cades e Berede."
+     },
+     {
+      "ref": "Gn 20:1",
+      "text": "Abraão habita algum tempo entre Cades e Sur."
+     }
+    ]
+   },
+   {
+    "id": "elparan",
+    "name": "El-Parã",
+    "modern": "Provavelmente Elate, perto de Eilat/Ácaba, no fundo do golfo de Ácaba",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:6",
+      "text": "Os reis ferem os horeus de Seir até El-Parã, junto ao deserto."
+     }
+    ]
+   },
+   {
+    "id": "gaza",
+    "name": "Gaza",
+    "modern": "Gaza",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:19",
+      "text": "Gaza marca a ponta sudoeste da terra dos cananeus."
+     }
+    ]
+   },
+   {
+    "id": "sodom",
+    "name": "Sodoma",
+    "modern": "Bab edh-Dhra, Jordânia? (outros: Tall el-Hammam, a nordeste do mar Morto)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 13:10-13",
+      "text": "Ló escolhe a campina do Jordão, bem regada, e arma suas tendas até Sodoma, cujos homens são muito maus."
+     },
+     {
+      "ref": "Gn 14:11-12",
+      "text": "Os quatro reis saqueiam Sodoma e levam Ló cativo."
+     },
+     {
+      "ref": "Gn 14:21-24",
+      "text": "Abrão recusa ficar com qualquer coisa dos bens oferecidos pelo rei de Sodoma."
+     },
+     {
+      "ref": "Gn 18:20-33",
+      "text": "Abraão intercede ao SENHOR por Sodoma: por amor de dez justos ela não será destruída."
+     },
+     {
+      "ref": "Gn 19:1-26",
+      "text": "Dois anjos tiram Ló da cidade; o SENHOR faz chover enxofre e fogo; a mulher de Ló olha para trás."
+     },
+     {
+      "ref": "Gn 19:27-29",
+      "text": "Das alturas Abraão vê a fumaça subir; Deus se lembra de Abraão e livra Ló."
+     }
+    ]
+   },
+   {
+    "id": "gomorrah",
+    "name": "Gomorra",
+    "modern": "Desconhecida; alguns a situam em Numeira, Jordânia, ao sul de Bab edh-Dhra",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:2,10",
+      "text": "O rei de Gomorra se une à revolta e foge na batalha de Sidim."
+     },
+     {
+      "ref": "Gn 18:20",
+      "text": "O clamor contra Sodoma e Gomorra é grande, e o seu pecado gravíssimo."
+     },
+     {
+      "ref": "Gn 19:24-25",
+      "text": "O SENHOR faz chover enxofre e fogo sobre Sodoma e Gomorra."
+     }
+    ]
+   },
+   {
+    "id": "zoar",
+    "name": "Zoar",
+    "modern": "Perto de es-Safi (Ghor es-Safi), Jordânia, a sudeste do mar Morto",
+    "meaning": "\"pequena\" (Gn 19:20-22)",
+    "events": [
+     {
+      "ref": "Gn 14:2",
+      "text": "Belá, que é Zoar, é uma das cinco cidades que se rebelam."
+     },
+     {
+      "ref": "Gn 19:18-23",
+      "text": "Ló pede para fugir a esta pequena cidade, e ela é poupada; o sol nasce quando ele chega."
+     },
+     {
+      "ref": "Gn 19:30",
+      "text": "Com medo de ficar em Zoar, Ló sobe para morar numa caverna no monte com as duas filhas."
+     }
+    ]
+   },
+   {
+    "id": "siddim",
+    "name": "Vale de Sidim",
+    "modern": "Região sul do mar Morto, Israel/Jordânia; o lugar exato é desconhecido",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:3",
+      "text": "Os cinco reis da campina se reúnem no vale de Sidim, \"que é o mar Salgado\"."
+     },
+     {
+      "ref": "Gn 14:8-10",
+      "text": "Eles são derrotados; o vale está cheio de poços de betume, e os reis de Sodoma e Gomorra caem neles ao fugir."
+     }
+    ]
+   },
+   {
+    "id": "engedi",
+    "name": "En-Gedi (Hazazom-Tamar)",
+    "modern": "Ein Gedi, Israel, na margem oeste do mar Morto",
+    "meaning": "\"fonte do cabrito\"",
+    "events": [
+     {
+      "ref": "Gn 14:7",
+      "text": "Os quatro reis ferem os amorreus que habitam em Hazazom-Tamar."
+     },
+     {
+      "ref": "2Cr 20:2",
+      "text": "Hazazom-Tamar é identificada com En-Gedi."
+     }
+    ]
+   },
+   {
+    "id": "karnaim",
+    "name": "Asterote-Carnaim",
+    "modern": "Tell Ashtara / Sheikh Sa'd, sul da Síria (Basã)",
+    "meaning": "\"Astarote dos dois chifres\"",
+    "events": [
+     {
+      "ref": "Gn 14:5",
+      "text": "Quedorlaomer e os reis que estavam com ele ferem os refains em Asterote-Carnaim."
+     }
+    ]
+   },
+   {
+    "id": "ham",
+    "name": "Hã",
+    "modern": "Ham, perto de Irbid, norte da Jordânia",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:5",
+      "text": "Os reis invasores ferem os zuzins em Hã."
+     }
+    ]
+   },
+   {
+    "id": "kiriathaim",
+    "name": "Savé-Quiriataim",
+    "modern": "Incerta; talvez Khirbet el-Qureiyat, Jordânia, ao norte do Arnom",
+    "meaning": "Quiriataim, \"duas cidades\"",
+    "events": [
+     {
+      "ref": "Gn 14:5",
+      "text": "Os reis invasores ferem os emins em Savé-Quiriataim."
+     }
+    ]
+   },
+   {
+    "id": "dan",
+    "name": "Dã (Laís)",
+    "modern": "Tel Dã, norte de Israel",
+    "meaning": "\"juiz\"",
+    "events": [
+     {
+      "ref": "Gn 14:14",
+      "text": "Abrão e seus 318 homens adestrados alcançam os reis em Dã, então chamada Laís (renomeada em Jz 18:29)."
+     }
+    ]
+   },
+   {
+    "id": "dothan",
+    "name": "Dotã",
+    "modern": "Tel Dotã, Cisjordânia, ao norte de Siquém",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 37:17",
+      "text": "José encontra os irmãos apascentando os rebanhos em Dotã."
+     },
+     {
+      "ref": "Gn 37:18-28",
+      "text": "Eles o lançam numa cisterna e o vendem por vinte siclos de prata a uma caravana que descia ao Egito."
+     },
+     {
+      "ref": "2Rs 6:13-17",
+      "text": "Muito depois, em Dotã, o moço de Eliseu vê o monte cheio de cavalos e carros de fogo."
+     }
+    ]
+   },
+   {
+    "id": "mizpah",
+    "name": "Galeede (Mispa)",
+    "modern": "Desconhecido; nos montes de Gileade, Jordânia",
+    "meaning": "Galeede, \"montão do testemunho\"; Mispa, \"torre de vigia\"",
+    "events": [
+     {
+      "ref": "Gn 31:22-25",
+      "text": "Labão persegue Jacó por sete dias e o alcança na região montanhosa de Gileade."
+     },
+     {
+      "ref": "Gn 31:44-49",
+      "text": "Eles fazem aliança e erguem um montão de pedras: \"Vigie o SENHOR entre mim e ti.\""
+     },
+     {
+      "ref": "Gn 31:55",
+      "text": "Labão beija os netos e as filhas, os abençoa e volta para casa."
+     }
+    ]
+   },
+   {
+    "id": "mahanaim",
+    "name": "Maanaim",
+    "modern": "Tell edh-Dhahab el-Gharbi, Jordânia (vale do Jaboque)",
+    "meaning": "\"dois acampamentos\"",
+    "events": [
+     {
+      "ref": "Gn 32:1-2",
+      "text": "Os anjos de Deus vêm ao encontro de Jacó; ele chama o lugar Maanaim."
+     },
+     {
+      "ref": "Gn 32:3-21",
+      "text": "Jacó envia mensageiros e presentes a Esaú, divide seu acampamento em dois e ora."
+     },
+     {
+      "ref": "2Sm 17:24",
+      "text": "Muito depois, Davi se refugia em Maanaim quando Absalão se rebela."
+     }
+    ]
+   },
+   {
+    "id": "penuel",
+    "name": "Peniel (Penuel)",
+    "modern": "Tell edh-Dhahab esh-Sharqi, Jordânia",
+    "meaning": "\"face de Deus\" (Gn 32:30)",
+    "events": [
+     {
+      "ref": "Gn 32:22-32",
+      "text": "No vau do Jaboque, Jacó luta até o amanhecer; recebe o nome de Israel e sai mancando."
+     },
+     {
+      "ref": "Gn 33:1-4",
+      "text": "Na manhã seguinte Esaú chega com 400 homens, corre ao encontro de Jacó e o abraça."
+     }
+    ]
+   },
+   {
+    "id": "succoth",
+    "name": "Sucote",
+    "modern": "Tell Deir Alla, Jordânia",
+    "meaning": "\"cabanas\"",
+    "events": [
+     {
+      "ref": "Gn 33:17",
+      "text": "Jacó edifica uma casa e faz cabanas para o gado; por isso o lugar se chama Sucote."
+     }
+    ]
+   },
+   {
+    "id": "timnah",
+    "name": "Timna",
+    "modern": "Tel Batash, Israel; outros preferem uma cidade da serra perto de Adulão",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 38:12-19",
+      "text": "Judá sobe a Timna para tosquiar as ovelhas; Tamar o encontra no caminho, em Enaim."
+     }
+    ]
+   },
+   {
+    "id": "adullam",
+    "name": "Adulão",
+    "modern": "Khirbet esh-Sheikh Madhkur, Israel (Sefelá)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 38:1-2",
+      "text": "Judá se aparta dos irmãos, fica com Hira, o adulamita, e se casa com uma cananeia."
+     },
+     {
+      "ref": "1Sm 22:1",
+      "text": "Muito depois, Davi se esconde na caverna de Adulão."
+     }
+    ]
+   },
+   {
+    "id": "atad",
+    "name": "Atade (Abel-Mizraim)",
+    "modern": "Desconhecida; \"além do Jordão\", talvez perto de Jericó",
+    "meaning": "Abel-Mizraim, \"pranto dos egípcios\"",
+    "events": [
+     {
+      "ref": "Gn 50:10-11",
+      "text": "O cortejo de Jacó faz pranto por sete dias na eira de Atade; os cananeus a chamam Abel-Mizraim."
+     }
+    ]
+   },
+   {
+    "id": "bozrah",
+    "name": "Bozra",
+    "modern": "Buseirah, Jordânia (Edom)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 36:33",
+      "text": "Jobabe, filho de Zerá, de Bozra, reina entre os primeiros reis de Edom."
+     },
+     {
+      "ref": "Is 63:1",
+      "text": "Isaías vê alguém que vem de Edom, \"de Bozra, com vestes tintas\"."
+     }
+    ]
+   },
+   {
+    "id": "shinar",
+    "name": "Sinear",
+    "modern": "Sul da Mesopotâmia (Babilônia), Iraque",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:10",
+      "text": "Babel, Ereque e Acade ficam na terra de Sinear, início do reino de Ninrode."
+     },
+     {
+      "ref": "Gn 11:2",
+      "text": "Os homens, migrando, acham uma planície em Sinear e ali habitam."
+     },
+     {
+      "ref": "Gn 14:1",
+      "text": "Anrafel, rei de Sinear, é um dos quatro reis invasores."
+     }
+    ]
+   },
+   {
+    "id": "paddan",
+    "name": "Padã-Arã",
+    "modern": "A planície de Harã, no alto Eufrates e no Balikh, Turquia/Síria",
+    "meaning": "\"campo\" ou \"planície de Arã\"",
+    "events": [
+     {
+      "ref": "Gn 25:20",
+      "text": "Isaque se casa com Rebeca, filha de Betuel, o arameu de Padã-Arã."
+     },
+     {
+      "ref": "Gn 28:2-7",
+      "text": "Isaque envia Jacó a Padã-Arã para tomar esposa dentre as filhas de Labão."
+     },
+     {
+      "ref": "Gn 31:18",
+      "text": "Jacó leva todo o gado que tinha adquirido em Padã-Arã."
+     },
+     {
+      "ref": "Gn 35:9",
+      "text": "Deus aparece de novo a Jacó, vindo ele de Padã-Arã."
+     },
+     {
+      "ref": "Gn 35:26",
+      "text": "São alistados os filhos de Jacó nascidos em Padã-Arã."
+     },
+     {
+      "ref": "Gn 46:15",
+      "text": "Lia deu a Jacó seus filhos e Diná em Padã-Arã."
+     }
+    ]
+   },
+   {
+    "id": "canaan",
+    "name": "Canaã",
+    "modern": "Israel, os territórios palestinos e o litoral do Líbano (a oeste do Jordão)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:15-19",
+      "text": "Os filhos de Canaã e os limites de sua terra, de Sidom a Gaza e às cidades da campina."
+     },
+     {
+      "ref": "Gn 12:5-7",
+      "text": "Abrão chega a Canaã, e o SENHOR diz: \"À tua descendência darei esta terra.\""
+     },
+     {
+      "ref": "Gn 17:8",
+      "text": "Deus promete toda a terra de Canaã à descendência de Abraão, em possessão perpétua."
+     },
+     {
+      "ref": "Gn 42:5",
+      "text": "A fome chega a Canaã, e os filhos de Jacó descem ao Egito para comprar cereal."
+     },
+     {
+      "ref": "Gn 50:13",
+      "text": "Jacó é levado de volta a Canaã para ser sepultado."
+     }
+    ]
+   },
+   {
+    "id": "egypt",
+    "name": "Egito",
+    "modern": "Egito (vale e delta do Nilo)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 12:10-20",
+      "text": "Numa fome, Abrão desce ao Egito; Sarai é levada à casa de Faraó até que vêm as pragas."
+     },
+     {
+      "ref": "Gn 39:1-6",
+      "text": "Vendido como escravo, José prospera na casa de Potifar, porque o SENHOR é com ele."
+     },
+     {
+      "ref": "Gn 41:37-46",
+      "text": "Aos 30 anos, José é posto sobre toda a terra do Egito."
+     },
+     {
+      "ref": "Gn 42:1-3",
+      "text": "Dez irmãos de José descem ao Egito para comprar cereal."
+     },
+     {
+      "ref": "Gn 45:1-15",
+      "text": "José se dá a conhecer aos irmãos: \"Para conservação da vida, Deus me enviou adiante de vós.\""
+     },
+     {
+      "ref": "Gn 50:22-26",
+      "text": "José morre com 110 anos e é posto num caixão no Egito, pedindo que seus ossos sejam levados."
+     }
+    ]
+   },
+   {
+    "id": "goshen",
+    "name": "Gósen",
+    "modern": "Wadi Tumilat e o leste do delta do Nilo, Egito",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 45:10",
+      "text": "José convida o pai a morar na terra de Gósen, perto dele."
+     },
+     {
+      "ref": "Gn 46:28-34",
+      "text": "José encontra Jacó em Gósen e chora longamente sobre o seu pescoço."
+     },
+     {
+      "ref": "Gn 47:1-6",
+      "text": "Faraó permite que a família de pastores habite em Gósen."
+     },
+     {
+      "ref": "Gn 47:27",
+      "text": "Israel habita em Gósen, adquire bens e se multiplica muito."
+     }
+    ]
+   },
+   {
+    "id": "assyria",
+    "name": "Assíria",
+    "modern": "Norte do Iraque, no alto Tigre",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 2:14",
+      "text": "O Tigre, um dos rios do Éden, corre pelo oriente da Assíria."
+     },
+     {
+      "ref": "Gn 10:11",
+      "text": "Ninrode passa à Assíria e edifica Nínive."
+     },
+     {
+      "ref": "Gn 25:18",
+      "text": "Os descendentes de Ismael habitam desde Havilá até Sur, na direção da Assíria."
+     }
+    ]
+   },
+   {
+    "id": "elam",
+    "name": "Elão",
+    "modern": "Cuzistão, sudoeste do Irã",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:22",
+      "text": "Elão é o primeiro filho de Sem."
+     },
+     {
+      "ref": "Gn 14:1,9",
+      "text": "Quedorlaomer, rei de Elão, lidera os quatro reis contra as cidades da campina."
+     }
+    ]
+   },
+   {
+    "id": "urartu",
+    "name": "Terra de Ararate (Urartu)",
+    "modern": "Planalto armênio: leste da Turquia, Armênia e noroeste do Irã",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 8:4",
+      "text": "A arca repousa \"sobre os montes de Ararate\" — uma terra, chamada Urartu nos registros assírios."
+     },
+     {
+      "ref": "2Rs 19:37",
+      "text": "Os filhos de Senaqueribe o matam e fogem para a terra de Ararate."
+     }
+    ]
+   },
+   {
+    "id": "aram",
+    "name": "Arã",
+    "modern": "Síria e o alto Eufrates",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:22-23",
+      "text": "Arã é filho de Sem, pai dos arameus."
+     },
+     {
+      "ref": "Gn 25:20",
+      "text": "Rebeca é filha de Betuel, o arameu, e irmã de Labão, o arameu."
+     },
+     {
+      "ref": "Dt 26:5",
+      "text": "Israel confessaria: \"Arameu prestes a perecer foi meu pai.\""
+     }
+    ]
+   },
+   {
+    "id": "negev",
+    "name": "Neguebe",
+    "modern": "O Neguebe, sul de Israel",
+    "meaning": "\"terra seca\", \"o sul\"",
+    "events": [
+     {
+      "ref": "Gn 12:9",
+      "text": "Abrão segue viagem, rumo ao Neguebe."
+     },
+     {
+      "ref": "Gn 13:1-3",
+      "text": "Rico em gado, prata e ouro, Abrão sobe do Egito para o Neguebe."
+     },
+     {
+      "ref": "Gn 20:1",
+      "text": "Abraão parte para o Neguebe e mora em Gerar."
+     },
+     {
+      "ref": "Gn 24:62",
+      "text": "Isaque habita no Neguebe quando Rebeca chega."
+     }
+    ]
+   },
+   {
+    "id": "shur",
+    "name": "Deserto de Sur",
+    "modern": "Norte do Sinai, a leste do delta do Nilo, Egito",
+    "meaning": "\"muro\"",
+    "events": [
+     {
+      "ref": "Gn 16:7",
+      "text": "O Anjo encontra Agar junto à fonte no caminho de Sur."
+     },
+     {
+      "ref": "Gn 20:1",
+      "text": "Abraão habita entre Cades e Sur."
+     },
+     {
+      "ref": "Gn 25:18",
+      "text": "Os descendentes de Ismael habitam até Sur, em frente do Egito."
+     },
+     {
+      "ref": "Êx 15:22",
+      "text": "Depois do mar Vermelho, Israel entra no deserto de Sur."
+     }
+    ]
+   },
+   {
+    "id": "paran",
+    "name": "Deserto de Parã",
+    "modern": "Centro-leste do Sinai e serras do Neguebe",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 14:6",
+      "text": "El-Parã fica junto ao deserto."
+     },
+     {
+      "ref": "Gn 21:20-21",
+      "text": "Ismael cresce no deserto de Parã e se torna flecheiro; sua mãe lhe toma uma mulher egípcia."
+     },
+     {
+      "ref": "Nm 10:12",
+      "text": "Mais tarde Israel acampa no deserto de Parã, vindo do Sinai."
+     }
+    ]
+   },
+   {
+    "id": "seir",
+    "name": "Monte Seir",
+    "modern": "Edom: as montanhas a leste da Arabá, sul da Jordânia",
+    "meaning": "\"peludo\", \"coberto de mato\"",
+    "events": [
+     {
+      "ref": "Gn 14:6",
+      "text": "Os reis ferem os horeus no seu monte Seir."
+     },
+     {
+      "ref": "Gn 32:3",
+      "text": "Jacó envia mensageiros a Esaú, na terra de Seir, território de Edom."
+     },
+     {
+      "ref": "Gn 33:14-16",
+      "text": "Jacó diz que irá devagar até Seir; Esaú volta para lá."
+     },
+     {
+      "ref": "Gn 36:8-9",
+      "text": "Esaú, que é Edom, habita no monte Seir."
+     }
+    ]
+   },
+   {
+    "id": "gilead",
+    "name": "Gileade",
+    "modern": "As montanhas a leste do Jordão, norte da Jordânia",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 31:21-25",
+      "text": "Jacó atravessa o Eufrates rumo à região montanhosa de Gileade, onde Labão o alcança."
+     },
+     {
+      "ref": "Gn 37:25",
+      "text": "Uma caravana de ismaelitas vem de Gileade com especiarias, bálsamo e mirra, a caminho do Egito."
+     }
+    ]
+   },
+   {
+    "id": "eden",
+    "name": "Éden?",
+    "modern": "Desconhecido. Gn 2 cita o Tigre e o Eufrates, por isso muitos mapas o põem no sul da Mesopotâmia; outros no planalto armênio",
+    "meaning": "\"delícias\"",
+    "events": [
+     {
+      "ref": "Gn 2:8-9",
+      "text": "O SENHOR Deus planta um jardim no Éden, da banda do oriente, e põe ali o homem."
+     },
+     {
+      "ref": "Gn 2:10-14",
+      "text": "Um rio sai do Éden e se divide em quatro: Pisom, Giom, Tigre e Eufrates."
+     },
+     {
+      "ref": "Gn 3:23-24",
+      "text": "O homem e a mulher são expulsos do jardim; querubins guardam o caminho da árvore da vida."
+     }
+    ]
+   },
+   {
+    "id": "kittim",
+    "name": "Quitim (Chipre)",
+    "modern": "Chipre (nome ligado a Kition, atual Larnaca)",
+    "meaning": "",
+    "events": [
+     {
+      "ref": "Gn 10:4",
+      "text": "Quitim é um dos filhos de Javã, entre os povos das terras do mar."
+     },
+     {
+      "ref": "Jr 2:10",
+      "text": "Jeremias manda Israel passar às terras de Quitim e observar."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "id": "noah",
+    "name": "Depois do Dilúvio",
+    "ref": "Gn 8:4; 11:2",
+    "steps": [
+     {
+      "site": "ararat",
+      "ref": "Gn 8:4,18-19",
+      "text": "A arca repousa \"sobre os montes de Ararate\", a terra de Urartu, não um pico com nome; Noé, sua família e os animais saem."
+     },
+     {
+      "site": "babel",
+      "ref": "Gn 11:2",
+      "text": "Seus descendentes acham uma planície na terra de Sinear e ali habitam. A Bíblia não dá o caminho; o mapa desce pelo Tigre."
+     }
+    ]
+   },
+   {
+    "id": "terah",
+    "name": "A família de Terá sai de Ur",
+    "ref": "Gn 11:31-32",
+    "steps": [
+     {
+      "site": "ur",
+      "ref": "Gn 11:31",
+      "text": "Terá toma Abrão, Sarai e Ló e sai de Ur dos caldeus para ir à terra de Canaã."
+     },
+     {
+      "site": "harran",
+      "ref": "Gn 11:31-32",
+      "text": "A Bíblia não dá o caminho; a rota habitual subia o Eufrates. Eles ficam em Harã, e Terá morre ali com 205 anos."
+     }
+    ]
+   },
+   {
+    "id": "abram",
+    "name": "O chamado e a viagem de Abrão",
+    "ref": "Gn 12–13",
+    "steps": [
+     {
+      "site": "harran",
+      "ref": "Gn 12:1-5",
+      "text": "O SENHOR chama Abrão para a terra que lhe mostraria; aos 75 anos ele parte com Sarai e Ló (c. 2091 a.C.; muitos estudiosos datam os patriarcas mais tarde, c. 1900–1700 a.C.)."
+     },
+     {
+      "site": "damascus",
+      "ref": "Gn 12:5; 15:2",
+      "text": "A Bíblia não diz por onde ele foi; a rota habitual das caravanas de Harã a Canaã passava por Alepo e Damasco. Seu servo Eliézer era \"de Damasco\"."
+     },
+     {
+      "site": "shechem",
+      "ref": "Gn 12:6-7",
+      "text": "Junto ao carvalho de Moré o SENHOR aparece: \"À tua descendência darei esta terra.\" Abrão levanta um altar."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gn 12:8-9",
+      "text": "Entre Betel e Ai ele arma a tenda, levanta um altar e invoca o SENHOR; depois segue rumo ao Neguebe."
+     },
+     {
+      "site": "memphis",
+      "ref": "Gn 12:10-20",
+      "text": "A fome leva Abrão ao Egito; Sarai é levada à casa de Faraó. A cidade não é nomeada; o mapa usa Mênfis."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gn 13:1-12",
+      "text": "De volta ao altar entre Betel e Ai, Abrão e Ló se separam; Ló escolhe a campina do Jordão."
+     },
+     {
+      "site": "mamre",
+      "ref": "Gn 13:14-18",
+      "text": "Deus promete a Abrão toda a terra que ele vê; Abrão passa a morar nos carvalhais de Manre, em Hebrom, e levanta um altar."
+     }
+    ]
+   },
+   {
+    "id": "kings",
+    "name": "A guerra dos reis",
+    "ref": "Gn 14:1-24",
+    "steps": [
+     {
+      "site": "karnaim",
+      "ref": "Gn 14:4-5",
+      "text": "Depois que as cinco cidades se rebelam, Quedorlaomer e seus aliados descem e ferem os refains em Asterote-Carnaim."
+     },
+     {
+      "site": "ham",
+      "ref": "Gn 14:5",
+      "text": "Eles ferem os zuzins em Hã."
+     },
+     {
+      "site": "kiriathaim",
+      "ref": "Gn 14:5",
+      "text": "Eles ferem os emins em Savé-Quiriataim."
+     },
+     {
+      "site": "elparan",
+      "ref": "Gn 14:6",
+      "text": "Ferem os horeus no monte Seir até El-Parã, junto ao deserto."
+     },
+     {
+      "site": "kadesh",
+      "ref": "Gn 14:7",
+      "text": "Voltam a En-Mispate (Cades) e ferem toda a terra dos amalequitas."
+     },
+     {
+      "site": "engedi",
+      "ref": "Gn 14:7",
+      "text": "Ferem os amorreus que habitam em Hazazom-Tamar (En-Gedi)."
+     },
+     {
+      "site": "siddim",
+      "ref": "Gn 14:8-12",
+      "text": "Os cinco reis são derrotados no vale de Sidim; Sodoma é saqueada e Ló, levado cativo."
+     },
+     {
+      "site": "dan",
+      "ref": "Gn 14:13-15",
+      "text": "Abrão toma 318 homens adestrados e alcança os reis em Dã (então Laís; Jz 18:29), atacando de noite."
+     },
+     {
+      "site": "hobah",
+      "ref": "Gn 14:15-16",
+      "text": "Ele os persegue até Hobá, ao norte de Damasco, e traz de volta Ló, as mulheres, o povo e os bens."
+     },
+     {
+      "site": "salem",
+      "ref": "Gn 14:17-20",
+      "text": "Melquisedeque, rei de Salém e sacerdote do Deus Altíssimo, abençoa Abrão; Abrão lhe dá o dízimo de tudo."
+     }
+    ]
+   },
+   {
+    "id": "abraham",
+    "name": "Os últimos anos de Abraão",
+    "ref": "Gn 18–23",
+    "steps": [
+     {
+      "site": "mamre",
+      "ref": "Gn 18:1-15",
+      "text": "Nos carvalhais de Manre o SENHOR promete que Sara terá um filho dentro de um ano."
+     },
+     {
+      "site": "gerar",
+      "ref": "Gn 20",
+      "text": "Abraão vai para Gerar e diz que Sara é sua irmã; Deus a protege e adverte Abimeleque em sonho."
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gn 21:22-34",
+      "text": "Em Berseba, Abraão faz aliança com Abimeleque por causa de um poço e invoca o Deus Eterno."
+     },
+     {
+      "site": "salem",
+      "ref": "Gn 22:1-14; 2Cr 3:1",
+      "text": "Deus prova Abraão num monte da terra de Moriá e provê um carneiro; Moriá é depois o monte do templo em Jerusalém."
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gn 22:19",
+      "text": "Abraão volta e passa a habitar em Berseba."
+     },
+     {
+      "site": "hebron",
+      "ref": "Gn 23",
+      "text": "Sara morre em Hebrom; Abraão compra a caverna de Macpela, sua primeira porção da terra prometida."
+     }
+    ]
+   },
+   {
+    "id": "hagar",
+    "name": "As duas fugas de Agar",
+    "ref": "Gn 16; 21:8-21",
+    "steps": [
+     {
+      "site": "mamre",
+      "ref": "Gn 16:1-6",
+      "text": "Sarai dá Agar a Abrão; quando Agar concebe e Sarai a humilha, ela foge. Abrão estava então em Manre (13:18)."
+     },
+     {
+      "site": "lahairoi",
+      "ref": "Gn 16:7-14",
+      "text": "O Anjo do SENHOR a encontra numa fonte no caminho de Sur e promete um filho, Ismael; o poço recebe o nome de Beer-Laai-Roi."
+     },
+     {
+      "site": "mamre",
+      "ref": "Gn 16:9,15-16",
+      "text": "Agar volta e dá à luz Ismael; Abrão tem 86 anos."
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gn 21:8-14",
+      "text": "Depois que Isaque é desmamado, Abraão despede Agar e Ismael com pão e água; ela anda errante no deserto de Berseba."
+     },
+     {
+      "site": "paran",
+      "ref": "Gn 21:15-21",
+      "text": "Deus ouve o menino e mostra a Agar um poço; Ismael cresce no deserto de Parã."
+     }
+    ]
+   },
+   {
+    "id": "servant",
+    "name": "Uma esposa para Isaque",
+    "ref": "Gn 24",
+    "steps": [
+     {
+      "site": "beersheba",
+      "ref": "Gn 24:1-10",
+      "text": "Abraão, já velho (provavelmente em Berseba ou Hebrom; 22:19; 23:2), envia seu servo à sua parentela com dez camelos."
+     },
+     {
+      "site": "harran",
+      "ref": "Gn 24:10-61",
+      "text": "Junto a um poço da cidade de Naor, na Mesopotâmia (no mapa, Harã), Rebeca dá de beber aos camelos e aceita partir."
+     },
+     {
+      "site": "lahairoi",
+      "ref": "Gn 24:62-67",
+      "text": "Isaque, vindo de Beer-Laai-Roi, encontra Rebeca no campo; ela se torna sua mulher, e ele a ama."
+     }
+    ]
+   },
+   {
+    "id": "isaac",
+    "name": "Isaque no Neguebe",
+    "ref": "Gn 25:11; 26",
+    "steps": [
+     {
+      "site": "lahairoi",
+      "ref": "Gn 25:11",
+      "text": "Depois da morte de Abraão, Deus abençoa Isaque, que habita junto a Beer-Laai-Roi."
+     },
+     {
+      "site": "gerar",
+      "ref": "Gn 26:1-16",
+      "text": "Numa fome, o SENHOR diz a Isaque que não desça ao Egito; ele fica em Gerar, colhe a cem por um e é mandado embora."
+     },
+     {
+      "site": "rehoboth",
+      "ref": "Gn 26:17-22",
+      "text": "Depois das contendas pelos poços Eseque e Sitna, Isaque cava Reobote: \"Agora o SENHOR nos deu lugar.\""
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gn 26:23-33",
+      "text": "O SENHOR aparece a Isaque em Berseba; ele levanta um altar e faz paz com Abimeleque."
+     }
+    ]
+   },
+   {
+    "id": "jacob",
+    "name": "A fuga e a volta de Jacó",
+    "ref": "Gn 28–35",
+    "steps": [
+     {
+      "site": "beersheba",
+      "ref": "Gn 27:41-28:5,10",
+      "text": "Fugindo da ira de Esaú, Jacó sai de Berseba para Padã-Arã, para tomar esposa entre as filhas de Labão."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gn 28:11-22",
+      "text": "Ele sonha com uma escada até o céu; Deus renova a promessa, e Jacó chama o lugar de Betel."
+     },
+     {
+      "site": "harran",
+      "ref": "Gn 29:1-31:21",
+      "text": "A Bíblia não dá o caminho. Em Harã, Jacó serve a Labão vinte anos, casa-se com Lia e Raquel e ganha rebanhos."
+     },
+     {
+      "site": "mizpah",
+      "ref": "Gn 31:21-55",
+      "text": "Jacó atravessa o Eufrates (o caminho não é dado) rumo a Gileade; Labão o alcança, e eles fazem aliança em Galeede (Mispa)."
+     },
+     {
+      "site": "mahanaim",
+      "ref": "Gn 32:1-21",
+      "text": "Anjos vêm ao encontro de Jacó em Maanaim; ele envia presentes a Esaú e ora."
+     },
+     {
+      "site": "penuel",
+      "ref": "Gn 32:22-32",
+      "text": "No Jaboque, Jacó luta até o amanhecer e recebe o nome de Israel; ele chama o lugar Peniel."
+     },
+     {
+      "site": "succoth",
+      "ref": "Gn 33:1-17",
+      "text": "Esaú corre a abraçá-lo; depois Jacó vai a Sucote e edifica uma casa e cabanas."
+     },
+     {
+      "site": "shechem",
+      "ref": "Gn 33:18-34:31",
+      "text": "Jacó compra terra em Siquém e levanta um altar; depois que Diná é violentada, Simeão e Levi matam os homens da cidade."
+     },
+     {
+      "site": "bethel",
+      "ref": "Gn 35:1-15",
+      "text": "Jacó enterra os deuses estranhos e sobe a Betel; Deus confirma o nome Israel e a promessa."
+     },
+     {
+      "site": "bethlehem",
+      "ref": "Gn 35:16-20",
+      "text": "No caminho de Efrata (Belém), Raquel morre ao dar à luz Benjamim."
+     },
+     {
+      "site": "hebron",
+      "ref": "Gn 35:27-29",
+      "text": "Jacó chega a Isaque em Manre, em Hebrom; Isaque morre com 180 anos, e Esaú e Jacó o sepultam."
+     }
+    ]
+   },
+   {
+    "id": "joseph",
+    "name": "José vendido para o Egito",
+    "ref": "Gn 37; 39:1; 41:45",
+    "steps": [
+     {
+      "site": "hebron",
+      "ref": "Gn 37:12-14",
+      "text": "Jacó envia José do vale de Hebrom para ver como estão os irmãos e os rebanhos."
+     },
+     {
+      "site": "shechem",
+      "ref": "Gn 37:14-17",
+      "text": "José anda perdido perto de Siquém até que um homem lhe diz que os irmãos foram para Dotã."
+     },
+     {
+      "site": "dothan",
+      "ref": "Gn 37:18-28",
+      "text": "Os irmãos o lançam numa cisterna e o vendem por vinte siclos de prata a uma caravana que descia ao Egito."
+     },
+     {
+      "site": "on",
+      "ref": "Gn 37:36; 39:1; 41:45",
+      "text": "Vendido a Potifar, José depois chega a governar o Egito e se casa com a filha do sacerdote de Om. O caminho da caravana não é dado."
+     }
+    ]
+   },
+   {
+    "id": "toegypt",
+    "name": "A família de Jacó desce ao Egito",
+    "ref": "Gn 46–50",
+    "steps": [
+     {
+      "site": "hebron",
+      "ref": "Gn 45:25-46:1",
+      "text": "Ao saber que José vive, Jacó parte com tudo o que tem: \"Irei e o verei antes que eu morra.\""
+     },
+     {
+      "site": "beersheba",
+      "ref": "Gn 46:1-7",
+      "text": "Em Berseba, Deus diz a Israel que não tema descer ao Egito; a casa de Jacó que entrou no Egito somava setenta pessoas (46:27)."
+     },
+     {
+      "site": "rameses",
+      "ref": "Gn 46:28-47:12,27",
+      "text": "José encontra o pai em Gósen e instala a família na terra de Ramessés (c. 1876 a.C.)."
+     },
+     {
+      "site": "atad",
+      "ref": "Gn 50:7-11",
+      "text": "Depois que Jacó morre no Egito, um grande cortejo faz pranto por ele sete dias em Atade, além do Jordão."
+     },
+     {
+      "site": "hebron",
+      "ref": "Gn 50:12-13",
+      "text": "Seus filhos o sepultam na caverna de Macpela, como ele havia pedido."
+     }
+    ]
+   }
+  ]
+ }
+}

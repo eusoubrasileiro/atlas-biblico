@@ -1,0 +1,1664 @@
+{
+ "en": {
+  "chapters": [
+   {
+    "ch": 1,
+    "title": "Creation",
+    "summary": "In six days God makes the heavens, the earth and all that lives, and makes man and woman in his image. He blesses the seventh day.",
+    "places": []
+   },
+   {
+    "ch": 2,
+    "title": "The garden of Eden",
+    "summary": "God forms the man, plants a garden in Eden, watered by a river that splits into four, and makes the woman. Where Eden lay is unknown; many look to southern Mesopotamia.",
+    "places": [
+     "eden"
+    ]
+   },
+   {
+    "ch": 3,
+    "title": "The fall",
+    "summary": "The serpent deceives the woman; the man and the woman eat the forbidden fruit. God promises that the woman's offspring will crush the serpent, and sends them out of Eden.",
+    "places": [
+     "eden"
+    ]
+   },
+   {
+    "ch": 4,
+    "title": "Cain and Abel",
+    "summary": "Cain kills his brother Abel and goes to live in Nod, east of Eden. Cain's line builds a city; Seth is born and people begin to call on the name of the LORD.",
+    "places": [
+     "eden"
+    ]
+   },
+   {
+    "ch": 5,
+    "title": "From Adam to Noah",
+    "summary": "The line from Adam through Seth to Noah. Enoch walked with God, and God took him.",
+    "places": []
+   },
+   {
+    "ch": 6,
+    "title": "Noah builds the ark",
+    "summary": "The earth is full of violence. God tells Noah, a righteous man, to build an ark for his family and the animals.",
+    "places": []
+   },
+   {
+    "ch": 7,
+    "title": "The flood",
+    "summary": "Noah, his family and the animals enter the ark. The waters cover the earth for 150 days.",
+    "places": []
+   },
+   {
+    "ch": 8,
+    "title": "The ark rests on Ararat",
+    "summary": "The ark rests on the mountains of Ararat, the land later called Urartu. Noah sends out a raven and a dove, leaves the ark and offers a sacrifice.",
+    "places": [
+     "ararat",
+     "urartu"
+    ]
+   },
+   {
+    "ch": 9,
+    "title": "God's covenant with Noah",
+    "summary": "God blesses Noah and sets the rainbow as the sign of his covenant. Noah's sons Shem, Ham and Japheth fill the earth.",
+    "places": []
+   },
+   {
+    "ch": 10,
+    "title": "The table of nations",
+    "summary": "The peoples that came from Shem, Ham and Japheth, by clans, languages, lands and nations. Nimrod builds Babel and Nineveh.",
+    "places": [
+     "babel",
+     "erech",
+     "accad",
+     "shinar",
+     "assyria",
+     "nineveh",
+     "calah",
+     "egypt",
+     "canaan",
+     "sidon",
+     "hamath",
+     "gerar",
+     "gaza",
+     "sodom",
+     "gomorrah",
+     "kittim",
+     "elam",
+     "aram"
+    ]
+   },
+   {
+    "ch": 11,
+    "title": "The tower of Babel",
+    "summary": "At Babel in Shinar God confuses the language of the builders and scatters them. Shem's line leads to Terah, who leaves Ur with Abram for Harran.",
+    "places": [
+     "babel",
+     "shinar",
+     "ur",
+     "harran",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 12,
+    "title": "The call of Abram",
+    "summary": "The LORD calls Abram to go to a land he will show him. Abram comes to Shechem and Bethel, then goes down to Egypt in a famine.",
+    "places": [
+     "harran",
+     "shechem",
+     "bethel",
+     "ai",
+     "negev",
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 13,
+    "title": "Abram and Lot part",
+    "summary": "Abram and Lot separate; Lot chooses the Jordan valley near Sodom. Abram settles by the oaks of Mamre at Hebron.",
+    "places": [
+     "bethel",
+     "ai",
+     "negev",
+     "sodom",
+     "zoar",
+     "mamre",
+     "hebron"
+    ]
+   },
+   {
+    "ch": 14,
+    "title": "Abram rescues Lot",
+    "summary": "Four eastern kings defeat the kings of Sodom and take Lot. Abram pursues them to Dan and Hobah, and Melchizedek king of Salem blesses him.",
+    "places": [
+     "siddim",
+     "sodom",
+     "gomorrah",
+     "zoar",
+     "shinar",
+     "elam",
+     "karnaim",
+     "ham",
+     "kiriathaim",
+     "seir",
+     "elparan",
+     "kadesh",
+     "engedi",
+     "dan",
+     "hobah",
+     "damascus",
+     "salem",
+     "mamre"
+    ]
+   },
+   {
+    "ch": 15,
+    "title": "God's covenant with Abram",
+    "summary": "God promises Abram a son and descendants like the stars, and Abram believes. God makes a covenant giving the land from the river of Egypt to the Euphrates.",
+    "places": [
+     "ur",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 16,
+    "title": "Hagar and Ishmael",
+    "summary": "Sarai gives Hagar to Abram. Hagar flees toward Shur; the angel of the LORD meets her at a spring, later called Beer-lahai-roi.",
+    "places": [
+     "lahairoi",
+     "shur",
+     "kadesh"
+    ]
+   },
+   {
+    "ch": 17,
+    "title": "The covenant of circumcision",
+    "summary": "God renames Abram Abraham and Sarai Sarah, promises Isaac, and gives circumcision as the sign of the covenant.",
+    "places": [
+     "canaan"
+    ]
+   },
+   {
+    "ch": 18,
+    "title": "Three visitors at Mamre",
+    "summary": "The LORD visits Abraham at Mamre and promises a son within a year. Abraham pleads for Sodom.",
+    "places": [
+     "mamre",
+     "sodom",
+     "gomorrah"
+    ]
+   },
+   {
+    "ch": 19,
+    "title": "Sodom and Gomorrah",
+    "summary": "Two angels bring Lot out of Sodom. The LORD rains sulfur and fire on Sodom and Gomorrah; Lot flees to Zoar.",
+    "places": [
+     "sodom",
+     "gomorrah",
+     "zoar"
+    ]
+   },
+   {
+    "ch": 20,
+    "title": "Abraham at Gerar",
+    "summary": "Abraham lives between Kadesh and Shur and stays at Gerar. God protects Sarah from king Abimelech.",
+    "places": [
+     "gerar",
+     "kadesh",
+     "shur",
+     "negev"
+    ]
+   },
+   {
+    "ch": 21,
+    "title": "Isaac is born",
+    "summary": "Isaac is born; Hagar and Ishmael are sent away to the wilderness of Paran. Abraham makes a treaty with Abimelech at Beersheba.",
+    "places": [
+     "beersheba",
+     "gerar",
+     "paran",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 22,
+    "title": "The testing of Abraham",
+    "summary": "God tells Abraham to offer Isaac on a mountain in the land of Moriah, then provides a ram. Later tradition links Moriah with Jerusalem (2 Chr 3:1).",
+    "places": [
+     "salem",
+     "beersheba"
+    ]
+   },
+   {
+    "ch": 23,
+    "title": "Sarah's burial",
+    "summary": "Sarah dies at Hebron. Abraham buys the field and cave of Machpelah from Ephron the Hittite.",
+    "places": [
+     "hebron",
+     "mamre",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 24,
+    "title": "A wife for Isaac",
+    "summary": "Abraham's servant goes to the city of Nahor in Aram-naharaim and meets Rebekah at the well. She comes back with him and marries Isaac.",
+    "places": [
+     "harran",
+     "paddan",
+     "lahairoi",
+     "negev"
+    ]
+   },
+   {
+    "ch": 25,
+    "title": "Abraham's death; Jacob and Esau",
+    "summary": "Abraham dies and is buried at Machpelah. Rebekah bears twins; Esau sells his birthright to Jacob for a meal.",
+    "places": [
+     "hebron",
+     "lahairoi",
+     "paddan",
+     "shur",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 26,
+    "title": "Isaac in Gerar",
+    "summary": "In a famine Isaac stays at Gerar. He digs wells, Esek, Sitnah and Rehoboth, and the LORD appears to him at Beersheba.",
+    "places": [
+     "gerar",
+     "rehoboth",
+     "beersheba",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 27,
+    "title": "Jacob takes the blessing",
+    "summary": "With Rebekah's help Jacob receives the blessing meant for Esau. Esau plans to kill him, and Jacob must flee to Laban in Harran.",
+    "places": [
+     "beersheba",
+     "harran"
+    ]
+   },
+   {
+    "ch": 28,
+    "title": "Jacob's dream at Bethel",
+    "summary": "On the way to Paddan-aram Jacob dreams of a ladder reaching heaven. God renews the promise to Abraham, and Jacob names the place Bethel.",
+    "places": [
+     "beersheba",
+     "bethel",
+     "paddan",
+     "harran"
+    ]
+   },
+   {
+    "ch": 29,
+    "title": "Jacob marries Leah and Rachel",
+    "summary": "Jacob meets Rachel at a well near Harran. Laban gives him Leah first, then Rachel, for fourteen years of work.",
+    "places": [
+     "harran",
+     "paddan"
+    ]
+   },
+   {
+    "ch": 30,
+    "title": "Jacob's children and flocks",
+    "summary": "Leah, Rachel and their servants bear eleven sons and a daughter. Jacob's flocks grow large.",
+    "places": [
+     "harran",
+     "paddan"
+    ]
+   },
+   {
+    "ch": 31,
+    "title": "Jacob leaves Laban",
+    "summary": "Jacob leaves secretly for Canaan. Laban overtakes him in the hill country of Gilead, and they make a covenant at Galeed, also called Mizpah.",
+    "places": [
+     "harran",
+     "gilead",
+     "mizpah",
+     "paddan",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 32,
+    "title": "Jacob wrestles at Penuel",
+    "summary": "Jacob meets angels at Mahanaim and sends gifts to Esau in Seir. At the Jabbok he wrestles with a man, who names him Israel.",
+    "places": [
+     "mahanaim",
+     "penuel",
+     "seir"
+    ]
+   },
+   {
+    "ch": 33,
+    "title": "Jacob meets Esau",
+    "summary": "Esau receives Jacob in peace and returns to Seir. Jacob builds a house at Succoth, then buys land at Shechem.",
+    "places": [
+     "succoth",
+     "shechem",
+     "seir"
+    ]
+   },
+   {
+    "ch": 34,
+    "title": "Dinah at Shechem",
+    "summary": "Shechem takes Dinah by force. Simeon and Levi kill the men of the city, and Jacob fears the people of the land.",
+    "places": [
+     "shechem"
+    ]
+   },
+   {
+    "ch": 35,
+    "title": "Back to Bethel",
+    "summary": "Jacob builds an altar at Bethel and God confirms the name Israel. Rachel dies giving birth to Benjamin near Bethlehem, and Isaac dies at Hebron.",
+    "places": [
+     "bethel",
+     "bethlehem",
+     "hebron",
+     "mamre"
+    ]
+   },
+   {
+    "ch": 36,
+    "title": "Esau's descendants",
+    "summary": "The family of Esau, who is Edom, in the hill country of Seir, with the Horite clans and the early kings of Edom.",
+    "places": [
+     "seir",
+     "bozrah"
+    ]
+   },
+   {
+    "ch": 37,
+    "title": "Joseph sold into Egypt",
+    "summary": "Joseph dreams of rule over his brothers. They sell him at Dothan to traders going to Egypt, where he is sold to Potiphar.",
+    "places": [
+     "hebron",
+     "shechem",
+     "dothan",
+     "gilead",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 38,
+    "title": "Judah and Tamar",
+    "summary": "Judah lives near Adullam. His widowed daughter-in-law Tamar meets him on the way to Timnah and bears twins, Perez and Zerah.",
+    "places": [
+     "adullam",
+     "timnah"
+    ]
+   },
+   {
+    "ch": 39,
+    "title": "Joseph in Potiphar's house",
+    "summary": "The LORD is with Joseph in Potiphar's house. Falsely accused by Potiphar's wife, he is put in prison.",
+    "places": [
+     "egypt"
+    ]
+   },
+   {
+    "ch": 40,
+    "title": "The two dreams in prison",
+    "summary": "Joseph explains the dreams of Pharaoh's cupbearer and baker. The cupbearer is restored but forgets Joseph.",
+    "places": [
+     "egypt"
+    ]
+   },
+   {
+    "ch": 41,
+    "title": "Joseph rules Egypt",
+    "summary": "Joseph explains Pharaoh's dreams of seven good and seven lean years. Pharaoh sets him over Egypt and gives him Asenath, daughter of the priest of On.",
+    "places": [
+     "on",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 42,
+    "title": "The brothers come to Egypt",
+    "summary": "In the famine Jacob sends ten sons to buy grain. Joseph knows them, keeps Simeon, and sends the rest home.",
+    "places": [
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 43,
+    "title": "The second journey",
+    "summary": "The brothers return to Egypt with Benjamin. Joseph eats with them in his house.",
+    "places": [
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 44,
+    "title": "The silver cup",
+    "summary": "Joseph's cup is found in Benjamin's sack. Judah offers himself as a slave in Benjamin's place.",
+    "places": [
+     "egypt"
+    ]
+   },
+   {
+    "ch": 45,
+    "title": "Joseph makes himself known",
+    "summary": "Joseph tells his brothers who he is: God sent him ahead to save lives. He invites his father to live in Goshen.",
+    "places": [
+     "goshen",
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 46,
+    "title": "Jacob goes down to Egypt",
+    "summary": "God speaks to Jacob at Beersheba: do not fear to go down to Egypt. Seventy souls of Jacob's house come to Goshen.",
+    "places": [
+     "beersheba",
+     "goshen",
+     "on",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 47,
+    "title": "Jacob before Pharaoh",
+    "summary": "Jacob blesses Pharaoh, and the family settles in the land of Rameses. Joseph buys the land of Egypt for Pharaoh during the famine.",
+    "places": [
+     "goshen",
+     "rameses",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 48,
+    "title": "Jacob blesses Ephraim and Manasseh",
+    "summary": "Jacob adopts Joseph's two sons and puts the younger, Ephraim, before Manasseh. He recalls God's promise at Luz and Rachel's grave near Bethlehem.",
+    "places": [
+     "egypt",
+     "bethel",
+     "bethlehem",
+     "shechem"
+    ]
+   },
+   {
+    "ch": 49,
+    "title": "Jacob blesses his sons",
+    "summary": "Jacob speaks over his twelve sons; the scepter will not depart from Judah. He dies and asks to be buried at Machpelah.",
+    "places": [
+     "hebron",
+     "sidon",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 50,
+    "title": "The burials and Joseph's death",
+    "summary": "Joseph buries Jacob at Machpelah after mourning at Atad. He forgives his brothers and dies in Egypt at 110.",
+    "places": [
+     "egypt",
+     "atad",
+     "hebron"
+    ]
+   }
+  ],
+  "modes": {
+   "none": {
+    "name": "No territories",
+    "pername": "Genesis: land, water and places",
+    "desc": "Land, water and places only. Turn on a layer to see the nations and peoples of Genesis."
+   },
+   "nations": {
+    "name": "The nations (Gen 10)",
+    "pername": "The table of nations (Gen 10)",
+    "desc": "Genesis 10 names the peoples by the names they were later known by. Colours show the line of Japheth, Ham and Shem; peoples beyond the map are named at its edge. The places follow the usual identifications, and many are debated."
+   },
+   "world": {
+    "name": "The world c. 2000 BC",
+    "pername": "The Near East c. 2100–1900 BC",
+    "desc": "The powers of Abraham's time on the conservative dating: Ur III until Elam took Ur c. 2004 BC, Egypt's Middle Kingdom, the city-states of Syria and Ashur, Hurrians in the north, Amorite herders in the steppe, and Canaan of villages and herdsmen. If the patriarchs are dated later, the picture is the age of Mari and Hammurabi."
+   },
+   "peoples": {
+    "name": "The patriarchs' neighbours",
+    "pername": "Peoples around the patriarchs (Gen 12–50)",
+    "desc": "The peoples Abraham, Isaac and Jacob met in Canaan and around it, and Abraham's own kin who became nations: Moab, Ammon, Edom, Ishmael, Midian and Aram. Borders are drawn from later texts and are approximate."
+   }
+  },
+  "kinds": {
+   "japheth": "Line of Japheth",
+   "ham": "Line of Ham",
+   "shem": "Line of Shem",
+   "power": "Great power",
+   "state": "Kingdom or city-state",
+   "people": "Peoples and herdsmen",
+   "family": "Jacob's family",
+   "kin": "Abraham's kin",
+   "land": "Peoples of the land"
+  },
+  "terr": {
+   "n_javan": {
+    "name": "Javan",
+    "ref": "Gen 10:2,4-5; Isa 66:19; Ezek 27:13",
+    "text": "Son of Japheth: the Ionian Greeks of the Aegean coast and islands. His sons include Elishah and Kittim (Cyprus); the coastland peoples spread from them (10:5). This identification is widely accepted."
+   },
+   "n_gomer": {
+    "name": "Gomer",
+    "ref": "Gen 10:2-3; Ezek 38:6",
+    "text": "Son of Japheth, father of Ashkenaz, Riphath and Togarmah. Usually linked with the Cimmerians (Gimirrai of Assyrian texts); placed here in Cappadocia, which Armenian tradition called Gamir. The exact area is uncertain."
+   },
+   "n_tubal": {
+    "name": "Tubal and Meshech",
+    "ref": "Gen 10:2; Ezek 27:13; 38:2",
+    "text": "Sons of Japheth, often named together. They match Tabal and Mushki of Assyrian records, peoples of central and eastern Anatolia; Ezekiel names them as traders in bronze and slaves. The identification is likely."
+   },
+   "n_togarmah": {
+    "name": "Togarmah",
+    "ref": "Gen 10:3; Ezek 27:14; 38:6",
+    "text": "Son of Gomer. Usually placed in eastern Anatolia toward Armenia, perhaps Til-Garimmu of Assyrian texts; Ezekiel says Beth-togarmah traded horses and mules. The identification is probable but not sure."
+   },
+   "n_madai": {
+    "name": "Madai (Medes)",
+    "ref": "Gen 10:2; 2 Kgs 17:6; Dan 5:28",
+    "text": "Son of Japheth: the Medes of north-western Iran, in the Zagros mountains. Later Israel was deported to the cities of the Medes. The identification is sure."
+   },
+   "n_mizraim": {
+    "name": "Mizraim (Egypt)",
+    "ref": "Gen 10:6,13-14",
+    "text": "Son of Ham; Mizraim is the Hebrew name of Egypt. Among his descendants are the Casluhim, from whom the Philistines came (10:14). The identification of Mizraim is sure; some of the peoples listed with him are not."
+   },
+   "n_canaan": {
+    "name": "Canaan",
+    "ref": "Gen 10:6,15-19",
+    "text": "Son of Ham and father of Sidon, Heth, the Jebusites, Amorites, Hivites, Arvadites, Hamathites and others. The area follows the borders of 10:19: from Sidon toward Gerar and Gaza, and toward Sodom and Gomorrah."
+   },
+   "n_nimrod": {
+    "name": "Nimrod's kingdom",
+    "ref": "Gen 10:8-12; Mic 5:6",
+    "text": "Nimrod, son of Cush, a mighty hunter before the LORD. His kingdom began with Babel, Erech and Accad in the land of Shinar, and from there he went to Assyria and built Nineveh and Calah. Who Nimrod was in history is unknown."
+   },
+   "n_lud": {
+    "name": "Lud",
+    "ref": "Gen 10:22; Isa 66:19",
+    "text": "Son of Shem. Most link Lud with Lydia in western Anatolia, though the Lydians spoke an Indo-European language. The identification is probable, not sure."
+   },
+   "n_aram": {
+    "name": "Aram",
+    "ref": "Gen 10:22-23",
+    "text": "Son of Shem, father of the Arameans of Syria and the great bend of the Euphrates. Abraham's relatives in Harran lived among them (Gen 24:10; 25:20). The identification is sure."
+   },
+   "n_asshur": {
+    "name": "Asshur (Assyria)",
+    "ref": "Gen 10:11,22",
+    "text": "Son of Shem, ancestor of Assyria on the upper Tigris, around the city of Ashur. Genesis also says Nimrod went into Assyria and built Nineveh (10:11). The identification is sure."
+   },
+   "n_arpachshad": {
+    "name": "Arpachshad",
+    "ref": "Gen 10:22,24; 11:10-13",
+    "text": "Son of Shem and ancestor of Eber and Abram. He is often placed east of the Tigris, near Arrapha (modern Kirkuk), but this is uncertain; some think of southern Mesopotamia instead."
+   },
+   "n_elam": {
+    "name": "Elam",
+    "ref": "Gen 10:22; 14:1; Dan 8:2",
+    "text": "Son of Shem: Elam in south-western Iran, with its capital at Susa. Chedorlaomer, king of Elam, led the eastern kings in Gen 14. The identification is sure, though the Elamite language is not Semitic."
+   },
+   "n_joktan": {
+    "name": "Sons of Joktan (Arabia)",
+    "ref": "Gen 10:25-30",
+    "text": "Joktan, brother of Peleg, was father of thirteen peoples, among them Sheba, Ophir and Havilah, who lived in Arabia (10:30). They lie beyond this map and are drawn at its south-east edge. Most of the names are placed only roughly."
+   },
+   "w_ur3": {
+    "name": "Third Dynasty of Ur",
+    "ref": "Gen 11:28,31",
+    "text": "Ur-Nammu and his son Shulgi ruled Sumer and Akkad from Ur (c. 2112–2004 BC), with temples, roads and thousands of written records. Elam sacked Ur c. 2004 BC. On the conservative dating Abram grew up in Ur in these years."
+   },
+   "w_egypt": {
+    "name": "Egypt, Middle Kingdom",
+    "ref": "Gen 12:10-20",
+    "text": "Egypt was reunited under Mentuhotep II c. 2055 BC, and the Middle Kingdom followed. Semitic herders often came down in famine, as Abram did. The kingdom was strong along the Nile; Sinai and the Negev lay outside it."
+   },
+   "w_elam": {
+    "name": "Elam",
+    "ref": "Gen 14:1,9",
+    "text": "Elam, ruled by the Shimashki kings and centred on Susa, rose against Ur and destroyed it c. 2004 BC. Genesis 14 names Chedorlaomer, king of Elam, at the head of a coalition; no outside record names him."
+   },
+   "w_ashur": {
+    "name": "Ashur",
+    "ref": "Gen 2:14; 10:11",
+    "text": "Ashur was a small city-state on the Tigris, under Ur for a time, that grew rich by trade in tin and cloth with Anatolia. Its empire came much later."
+   },
+   "w_mari": {
+    "name": "Mari",
+    "ref": "",
+    "text": "Mari, on the middle Euphrates, controlled the river trade between Babylonia and Syria. The Bible does not name it, but its later archive (c. 1800–1760 BC) shows a world of Amorite tribes and names much like those of Genesis."
+   },
+   "w_ebla": {
+    "name": "Ebla and north Syria",
+    "ref": "",
+    "text": "Ebla, south of Aleppo, and other city-states ruled north Syria; Ebla was rebuilt after an earlier destruction. The Bible does not name Ebla, and early claims that its tablets mention Sodom are not accepted."
+   },
+   "w_hurri": {
+    "name": "Hurrians",
+    "ref": "Gen 14:6; 36:20-30",
+    "text": "The Hurrians lived in the hills of the north, around Urkesh and the upper Khabur, near Harran. Some link the Horites of Seir with them, but this is debated."
+   },
+   "w_anatolia": {
+    "name": "Anatolian city-states",
+    "ref": "",
+    "text": "Kanesh and other cities of central Anatolia traded with merchants from Ashur, who lived in their own quarter there. The later Hittite kingdom grew from this land."
+   },
+   "w_amorites": {
+    "name": "Amorites",
+    "ref": "Gen 14:7,13; 15:16",
+    "text": "The Amorites (Martu to the Sumerians) were herders of the Syrian steppe who pressed into Mesopotamia; Ur built a wall against them. Genesis knows Amorites in Canaan too, like Mamre, Abram's ally (14:13)."
+   },
+   "w_canaan": {
+    "name": "Canaan",
+    "ref": "Gen 12:5-6",
+    "text": "Canaan had few walled cities in these years (EB IV / MB I): villages, seasonal camps and herdsmen. This fits tent-dwellers like Abram moving between Shechem, Bethel and the Negev."
+   },
+   "p_goshen": {
+    "name": "Goshen",
+    "ref": "Gen 45:10; 47:27",
+    "text": "The land in the eastern Nile delta where Jacob's family settled with their flocks. Genesis also calls it the land of Rameses (47:11). Its place in the delta is fairly sure; its limits are not."
+   },
+   "p_hittites": {
+    "name": "Sons of Heth",
+    "ref": "Gen 23; 26:34; 27:46",
+    "text": "The sons of Heth lived at Hebron and sold Abraham the cave of Machpelah; Esau married Hittite women. How they relate to the Hittite empire of Anatolia is debated; they may be a local people with a similar name."
+   },
+   "p_canaanites": {
+    "name": "Canaanites and Perizzites",
+    "ref": "Gen 12:6; 13:7; 34:30",
+    "text": "The people of the land in the hill country, already there when Abram came to Shechem. The Perizzites may have been village-dwellers. Jacob feared them after the killing at Shechem."
+   },
+   "p_philistines": {
+    "name": "Philistines of Gerar",
+    "ref": "Gen 21:32-34; 26:1,14-18",
+    "text": "Abimelech, king of Gerar, made treaties with Abraham and Isaac. The great Philistine cities came centuries later, so some call this an anachronism; others see an earlier Aegean group or a later name used for the same land."
+   },
+   "p_rephaim": {
+    "name": "Rephaim, Zuzim and Emim",
+    "ref": "Gen 14:5; Deut 2:10-11,20",
+    "text": "Peoples east of the Jordan defeated by Chedorlaomer at Ashteroth-karnaim, Ham and Shaveh-kiriathaim. Deuteronomy says they were tall, and that Moab called them Emim and Ammon called them Zamzummim."
+   },
+   "p_ammon": {
+    "name": "Ammon",
+    "ref": "Gen 19:38; Deut 2:19",
+    "text": "Ammon descended from Lot through his younger daughter. The area shows the land they held later, on the upper Jabbok, east of Gilead."
+   },
+   "p_moab": {
+    "name": "Moab",
+    "ref": "Gen 19:37; Deut 2:9",
+    "text": "Moab descended from Lot through his elder daughter. The area shows their later land on the plateau east of the Salt Sea."
+   },
+   "p_edom": {
+    "name": "Edom (Seir)",
+    "ref": "Gen 32:3; 36",
+    "text": "Esau, who is Edom, settled in the hill country of Seir, south-east of the Salt Sea, where the Horites lived before him. Genesis 36 lists his clans and the kings of Edom."
+   },
+   "p_ishmael": {
+    "name": "Ishmaelites",
+    "ref": "Gen 25:12-18; 37:25-28",
+    "text": "The twelve tribes of Ishmael lived 'from Havilah to Shur, which is opposite Egypt'. Ishmaelite traders carried Joseph to Egypt. Their range is only roughly known."
+   },
+   "p_midian": {
+    "name": "Midianites",
+    "ref": "Gen 25:1-6; 37:28,36",
+    "text": "Midian was a son of Abraham by Keturah, sent away to the east. Midianite traders took part in selling Joseph. They are usually placed east of the Gulf of Aqaba."
+   },
+   "p_aram": {
+    "name": "Arameans of Paddan-aram",
+    "ref": "Gen 22:20-23; 24; 29–31",
+    "text": "The family of Nahor, Bethuel and Laban lived in Paddan-aram, around Harran. Isaac's and Jacob's wives came from here, and Jacob served Laban twenty years."
+   },
+   "p_egypt": {
+    "name": "Egypt",
+    "ref": "Gen 12:10-20; 41:41-57",
+    "text": "The great kingdom of the Nile, where Abram went in famine and Joseph ruled under Pharaoh. Genesis does not name any Pharaoh, so the exact dynasty is debated."
+   }
+  },
+  "edge": {
+   "put": "← Put (Libya)",
+   "cush": "↓ Cush (Nubia)",
+   "caphtor": "← Caphtor (Crete)",
+   "magog": "↑ Magog, Ashkenaz, Riphath",
+   "tiras": "↑ Tiras",
+   "sheba": "↓ Sheba, Havilah, Ophir (Arabia)",
+   "tarshish": "← Tarshish, Dodanim"
+  },
+  "water": [
+   "Great Sea (Mediterranean)",
+   "Gulf of Suez",
+   "Gulf of Aqaba",
+   "Lower Sea (Persian Gulf)",
+   "Caspian Sea",
+   "Lake Van",
+   "Lake Urmia",
+   "Salt Sea (Dead Sea)",
+   "Sea of Chinnereth",
+   "Euphrates",
+   "Tigris (Hiddekel)",
+   "Nile",
+   "Balikh",
+   "Khabur",
+   "Orontes",
+   "Jordan",
+   "Pelusiac branch (ancient)",
+   "Aras",
+   "Karun",
+   "Diyala",
+   "Great Zab"
+  ],
+  "roads": {
+   "euphrates": "Euphrates road",
+   "harran": "Road of Harran and Damascus",
+   "tigris": "Tigris road",
+   "susa": "Road to Susa",
+   "maris": "Way of the Sea",
+   "kings": "King's Highway",
+   "shur": "Way of Shur",
+   "coastS": "Phoenician coast road",
+   "ridge": "Ridge Route",
+   "coast": "Coast road",
+   "arabah": "Way of the Arabah",
+   "negev": "Negev road",
+   "jezreel": "Jezreel Valley road",
+   "jericho": "Jericho road",
+   "jordan": "Jordan Valley road",
+   "bashan": "Road to Damascus",
+   "horon": "Ascent of Beth-horon",
+   "sorek": "Sorek Valley road",
+   "elah": "Elah Valley road"
+  },
+  "tl": [
+   [
+    "—",
+    "The flood; the ark rests on the mountains of Ararat (Gen 8:4)"
+   ],
+   [
+    "c. 2166 BC",
+    "Abram born in Ur (Gen 11:26-28)"
+   ],
+   [
+    "c. 2091 BC",
+    "Abram, 75, leaves Harran for Canaan (Gen 12:4)"
+   ],
+   [
+    "c. 2067 BC",
+    "Covenant of circumcision; Sodom destroyed (Gen 17–19)"
+   ],
+   [
+    "c. 2066 BC",
+    "Isaac born; Abraham is 100 (Gen 21:5)"
+   ],
+   [
+    "c. 2006 BC",
+    "Jacob and Esau born; Isaac is 60 (Gen 25:26)"
+   ],
+   [
+    "c. 1991 BC",
+    "Abraham dies at 175 (Gen 25:7-8)"
+   ],
+   [
+    "c. 1929 BC",
+    "Jacob flees to Laban in Harran (Gen 28)"
+   ],
+   [
+    "c. 1898 BC",
+    "Joseph, 17, sold into Egypt (Gen 37:2,28)"
+   ],
+   [
+    "c. 1885 BC",
+    "Joseph, 30, rules Egypt under Pharaoh (Gen 41:46)"
+   ],
+   [
+    "c. 1876 BC",
+    "Jacob, 130, goes down to Egypt (Gen 47:9)"
+   ],
+   [
+    "c. 1805 BC",
+    "Joseph dies at 110 (Gen 50:26)"
+   ]
+  ],
+  "tlNote": "Dates follow the conservative chronology built from the ages in Genesis and 1 Kgs 6:1; many scholars date the patriarchs later, c. 1900–1700 BC.",
+  "sourcesText": "Place identifications follow OpenBible.info; the peoples of Genesis 10 follow the usual identifications of standard Bible atlases. Borders are approximate and drawn for teaching. Relief comes from SRTM terrain tiles and rivers from OpenStreetMap and Natural Earth, with the ancient Pelusiac branch of the Nile and the Dead Sea at its older, higher level. The three Ark sites shown are traditions, not findings."
+ },
+ "pt": {
+  "chapters": [
+   {
+    "ch": 1,
+    "title": "A criação",
+    "summary": "Em seis dias Deus faz os céus, a terra e todo ser vivo, e cria o homem e a mulher à sua imagem. Ele abençoa o sétimo dia.",
+    "places": []
+   },
+   {
+    "ch": 2,
+    "title": "O jardim do Éden",
+    "summary": "Deus forma o homem, planta um jardim no Éden, regado por um rio que se divide em quatro, e faz a mulher. Não se sabe onde ficava o Éden; muitos pensam no sul da Mesopotâmia.",
+    "places": [
+     "eden"
+    ]
+   },
+   {
+    "ch": 3,
+    "title": "A queda",
+    "summary": "A serpente engana a mulher; o homem e a mulher comem o fruto proibido. Deus promete que a descendência da mulher ferirá a serpente e os manda para fora do Éden.",
+    "places": [
+     "eden"
+    ]
+   },
+   {
+    "ch": 4,
+    "title": "Caim e Abel",
+    "summary": "Caim mata o irmão Abel e vai morar em Node, ao oriente do Éden. A linhagem de Caim constrói uma cidade; nasce Sete, e começam a invocar o nome do SENHOR.",
+    "places": [
+     "eden"
+    ]
+   },
+   {
+    "ch": 5,
+    "title": "De Adão a Noé",
+    "summary": "A linhagem de Adão, por Sete, até Noé. Enoque andou com Deus, e Deus o tomou para si.",
+    "places": []
+   },
+   {
+    "ch": 6,
+    "title": "Noé constrói a arca",
+    "summary": "A terra está cheia de violência. Deus manda Noé, homem justo, construir uma arca para a família e os animais.",
+    "places": []
+   },
+   {
+    "ch": 7,
+    "title": "O dilúvio",
+    "summary": "Noé, a família e os animais entram na arca. As águas cobrem a terra por 150 dias.",
+    "places": []
+   },
+   {
+    "ch": 8,
+    "title": "A arca para no Ararate",
+    "summary": "A arca repousa sobre os montes de Ararate, a terra depois chamada Urartu. Noé solta um corvo e uma pomba, sai da arca e oferece sacrifício.",
+    "places": [
+     "ararat",
+     "urartu"
+    ]
+   },
+   {
+    "ch": 9,
+    "title": "A aliança com Noé",
+    "summary": "Deus abençoa Noé e põe o arco-íris como sinal da sua aliança. Os filhos de Noé, Sem, Cam e Jafé, povoam a terra.",
+    "places": []
+   },
+   {
+    "ch": 10,
+    "title": "A tábua das nações",
+    "summary": "Os povos que vieram de Sem, Cam e Jafé, por famílias, línguas, terras e nações. Ninrode edifica Babel e Nínive.",
+    "places": [
+     "babel",
+     "erech",
+     "accad",
+     "shinar",
+     "assyria",
+     "nineveh",
+     "calah",
+     "egypt",
+     "canaan",
+     "sidon",
+     "hamath",
+     "gerar",
+     "gaza",
+     "sodom",
+     "gomorrah",
+     "kittim",
+     "elam",
+     "aram"
+    ]
+   },
+   {
+    "ch": 11,
+    "title": "A torre de Babel",
+    "summary": "Em Babel, na terra de Sinear, Deus confunde a língua dos construtores e os espalha. A linhagem de Sem chega a Terá, que sai de Ur com Abrão para Harã.",
+    "places": [
+     "babel",
+     "shinar",
+     "ur",
+     "harran",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 12,
+    "title": "O chamado de Abrão",
+    "summary": "O SENHOR chama Abrão para ir à terra que lhe mostrará. Abrão chega a Siquém e Betel e, na fome, desce ao Egito.",
+    "places": [
+     "harran",
+     "shechem",
+     "bethel",
+     "ai",
+     "negev",
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 13,
+    "title": "Abrão e Ló se separam",
+    "summary": "Abrão e Ló se separam; Ló escolhe a campina do Jordão, perto de Sodoma. Abrão se fixa junto aos carvalhais de Manre, em Hebrom.",
+    "places": [
+     "bethel",
+     "ai",
+     "negev",
+     "sodom",
+     "zoar",
+     "mamre",
+     "hebron"
+    ]
+   },
+   {
+    "ch": 14,
+    "title": "Abrão liberta Ló",
+    "summary": "Quatro reis do oriente vencem os reis de Sodoma e levam Ló. Abrão os persegue até Dã e Hobá, e Melquisedeque, rei de Salém, o abençoa.",
+    "places": [
+     "siddim",
+     "sodom",
+     "gomorrah",
+     "zoar",
+     "shinar",
+     "elam",
+     "karnaim",
+     "ham",
+     "kiriathaim",
+     "seir",
+     "elparan",
+     "kadesh",
+     "engedi",
+     "dan",
+     "hobah",
+     "damascus",
+     "salem",
+     "mamre"
+    ]
+   },
+   {
+    "ch": 15,
+    "title": "A aliança com Abrão",
+    "summary": "Deus promete a Abrão um filho e descendentes como as estrelas, e Abrão crê. Deus faz aliança e dá a terra desde o rio do Egito até o Eufrates.",
+    "places": [
+     "ur",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 16,
+    "title": "Agar e Ismael",
+    "summary": "Sarai dá Agar a Abrão. Agar foge rumo a Sur; o Anjo do SENHOR a encontra junto a uma fonte, depois chamada Beer-Laai-Roi.",
+    "places": [
+     "lahairoi",
+     "shur",
+     "kadesh"
+    ]
+   },
+   {
+    "ch": 17,
+    "title": "A aliança da circuncisão",
+    "summary": "Deus muda o nome de Abrão para Abraão e de Sarai para Sara, promete Isaque e dá a circuncisão como sinal da aliança.",
+    "places": [
+     "canaan"
+    ]
+   },
+   {
+    "ch": 18,
+    "title": "Três visitantes em Manre",
+    "summary": "O SENHOR visita Abraão em Manre e promete um filho dentro de um ano. Abraão intercede por Sodoma.",
+    "places": [
+     "mamre",
+     "sodom",
+     "gomorrah"
+    ]
+   },
+   {
+    "ch": 19,
+    "title": "Sodoma e Gomorra",
+    "summary": "Dois anjos tiram Ló de Sodoma. O SENHOR faz chover enxofre e fogo sobre Sodoma e Gomorra; Ló foge para Zoar.",
+    "places": [
+     "sodom",
+     "gomorrah",
+     "zoar"
+    ]
+   },
+   {
+    "ch": 20,
+    "title": "Abraão em Gerar",
+    "summary": "Abraão habita entre Cades e Sur e mora em Gerar. Deus protege Sara do rei Abimeleque.",
+    "places": [
+     "gerar",
+     "kadesh",
+     "shur",
+     "negev"
+    ]
+   },
+   {
+    "ch": 21,
+    "title": "Nasce Isaque",
+    "summary": "Nasce Isaque; Agar e Ismael são despedidos para o deserto de Parã. Abraão faz aliança com Abimeleque em Berseba.",
+    "places": [
+     "beersheba",
+     "gerar",
+     "paran",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 22,
+    "title": "A prova de Abraão",
+    "summary": "Deus manda Abraão oferecer Isaque num monte da terra de Moriá e depois provê um cordeiro. Mais tarde Moriá é ligado a Jerusalém (2Cr 3:1).",
+    "places": [
+     "salem",
+     "beersheba"
+    ]
+   },
+   {
+    "ch": 23,
+    "title": "O sepultamento de Sara",
+    "summary": "Sara morre em Hebrom. Abraão compra o campo e a caverna de Macpela de Efrom, o heteu.",
+    "places": [
+     "hebron",
+     "mamre",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 24,
+    "title": "Uma esposa para Isaque",
+    "summary": "O servo de Abraão vai à cidade de Naor, na Mesopotâmia, e encontra Rebeca junto ao poço. Ela volta com ele e se casa com Isaque.",
+    "places": [
+     "harran",
+     "paddan",
+     "lahairoi",
+     "negev"
+    ]
+   },
+   {
+    "ch": 25,
+    "title": "Morre Abraão; Jacó e Esaú",
+    "summary": "Abraão morre e é sepultado em Macpela. Rebeca dá à luz gêmeos; Esaú vende a Jacó o direito de primogenitura por um prato de comida.",
+    "places": [
+     "hebron",
+     "lahairoi",
+     "paddan",
+     "shur",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 26,
+    "title": "Isaque em Gerar",
+    "summary": "Na fome, Isaque fica em Gerar. Cava os poços Eseque, Sitna e Reobote, e o SENHOR lhe aparece em Berseba.",
+    "places": [
+     "gerar",
+     "rehoboth",
+     "beersheba",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 27,
+    "title": "Jacó recebe a bênção",
+    "summary": "Com a ajuda de Rebeca, Jacó recebe a bênção que era de Esaú. Esaú quer matá-lo, e Jacó precisa fugir para Labão, em Harã.",
+    "places": [
+     "beersheba",
+     "harran"
+    ]
+   },
+   {
+    "ch": 28,
+    "title": "O sonho de Jacó em Betel",
+    "summary": "A caminho de Padã-Arã, Jacó sonha com uma escada que chega ao céu. Deus renova a promessa feita a Abraão, e Jacó chama o lugar de Betel.",
+    "places": [
+     "beersheba",
+     "bethel",
+     "paddan",
+     "harran"
+    ]
+   },
+   {
+    "ch": 29,
+    "title": "Jacó casa com Lia e Raquel",
+    "summary": "Jacó encontra Raquel num poço perto de Harã. Labão lhe dá primeiro Lia, depois Raquel, por catorze anos de trabalho.",
+    "places": [
+     "harran",
+     "paddan"
+    ]
+   },
+   {
+    "ch": 30,
+    "title": "Os filhos e os rebanhos de Jacó",
+    "summary": "Lia, Raquel e suas servas dão a Jacó onze filhos e uma filha. Os rebanhos de Jacó crescem muito.",
+    "places": [
+     "harran",
+     "paddan"
+    ]
+   },
+   {
+    "ch": 31,
+    "title": "Jacó deixa Labão",
+    "summary": "Jacó parte às escondidas para Canaã. Labão o alcança na região montanhosa de Gileade, e fazem aliança em Galeede, também chamado Mispa.",
+    "places": [
+     "harran",
+     "gilead",
+     "mizpah",
+     "paddan",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 32,
+    "title": "Jacó luta em Peniel",
+    "summary": "Jacó encontra anjos em Maanaim e manda presentes a Esaú, em Seir. No Jaboque luta com um homem, que lhe dá o nome de Israel.",
+    "places": [
+     "mahanaim",
+     "penuel",
+     "seir"
+    ]
+   },
+   {
+    "ch": 33,
+    "title": "Jacó encontra Esaú",
+    "summary": "Esaú recebe Jacó em paz e volta para Seir. Jacó constrói uma casa em Sucote e depois compra terra em Siquém.",
+    "places": [
+     "succoth",
+     "shechem",
+     "seir"
+    ]
+   },
+   {
+    "ch": 34,
+    "title": "Diná em Siquém",
+    "summary": "Siquém violenta Diná. Simeão e Levi matam os homens da cidade, e Jacó teme os povos da terra.",
+    "places": [
+     "shechem"
+    ]
+   },
+   {
+    "ch": 35,
+    "title": "De volta a Betel",
+    "summary": "Jacó levanta um altar em Betel, e Deus confirma o nome Israel. Raquel morre ao dar à luz Benjamim perto de Belém, e Isaque morre em Hebrom.",
+    "places": [
+     "bethel",
+     "bethlehem",
+     "hebron",
+     "mamre"
+    ]
+   },
+   {
+    "ch": 36,
+    "title": "Os descendentes de Esaú",
+    "summary": "A família de Esaú, que é Edom, na região montanhosa de Seir, com os clãs dos horeus e os primeiros reis de Edom.",
+    "places": [
+     "seir",
+     "bozrah"
+    ]
+   },
+   {
+    "ch": 37,
+    "title": "José vendido para o Egito",
+    "summary": "José sonha que reinará sobre os irmãos. Eles o vendem em Dotã a mercadores que descem ao Egito, onde é vendido a Potifar.",
+    "places": [
+     "hebron",
+     "shechem",
+     "dothan",
+     "gilead",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 38,
+    "title": "Judá e Tamar",
+    "summary": "Judá mora perto de Adulão. Tamar, sua nora viúva, o encontra no caminho de Timna e tem gêmeos, Perez e Zera.",
+    "places": [
+     "adullam",
+     "timnah"
+    ]
+   },
+   {
+    "ch": 39,
+    "title": "José na casa de Potifar",
+    "summary": "O SENHOR está com José na casa de Potifar. Acusado falsamente pela mulher de Potifar, ele é posto na prisão.",
+    "places": [
+     "egypt"
+    ]
+   },
+   {
+    "ch": 40,
+    "title": "Os dois sonhos na prisão",
+    "summary": "José interpreta os sonhos do copeiro e do padeiro de Faraó. O copeiro volta ao cargo, mas se esquece de José.",
+    "places": [
+     "egypt"
+    ]
+   },
+   {
+    "ch": 41,
+    "title": "José governa o Egito",
+    "summary": "José interpreta os sonhos de Faraó: sete anos de fartura e sete de fome. Faraó o põe sobre o Egito e lhe dá Asenate, filha do sacerdote de Om.",
+    "places": [
+     "on",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 42,
+    "title": "Os irmãos vão ao Egito",
+    "summary": "Na fome, Jacó manda dez filhos comprar trigo. José os reconhece, retém Simeão e manda os outros de volta.",
+    "places": [
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 43,
+    "title": "A segunda viagem",
+    "summary": "Os irmãos voltam ao Egito com Benjamim. José come com eles em sua casa.",
+    "places": [
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 44,
+    "title": "A taça de prata",
+    "summary": "A taça de José é achada no saco de Benjamim. Judá se oferece como escravo no lugar de Benjamim.",
+    "places": [
+     "egypt"
+    ]
+   },
+   {
+    "ch": 45,
+    "title": "José se dá a conhecer",
+    "summary": "José revela quem é aos irmãos: Deus o enviou adiante para preservar vidas. Ele chama o pai para morar em Gósen.",
+    "places": [
+     "goshen",
+     "egypt",
+     "canaan"
+    ]
+   },
+   {
+    "ch": 46,
+    "title": "Jacó desce ao Egito",
+    "summary": "Deus fala a Jacó em Berseba: não temas descer ao Egito. As setenta pessoas da casa de Jacó chegam a Gósen.",
+    "places": [
+     "beersheba",
+     "goshen",
+     "on",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 47,
+    "title": "Jacó diante de Faraó",
+    "summary": "Jacó abençoa Faraó, e a família se estabelece na terra de Ramessés. Na fome, José compra a terra do Egito para Faraó.",
+    "places": [
+     "goshen",
+     "rameses",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 48,
+    "title": "Jacó abençoa Efraim e Manassés",
+    "summary": "Jacó adota os dois filhos de José e põe o mais novo, Efraim, à frente de Manassés. Lembra a promessa de Deus em Luz e o túmulo de Raquel perto de Belém.",
+    "places": [
+     "egypt",
+     "bethel",
+     "bethlehem",
+     "shechem"
+    ]
+   },
+   {
+    "ch": 49,
+    "title": "Jacó abençoa os filhos",
+    "summary": "Jacó fala sobre os doze filhos; o cetro não se arredará de Judá. Ele morre e pede para ser sepultado em Macpela.",
+    "places": [
+     "hebron",
+     "sidon",
+     "egypt"
+    ]
+   },
+   {
+    "ch": 50,
+    "title": "Os sepultamentos e a morte de José",
+    "summary": "José sepulta Jacó em Macpela, depois do luto em Atade. Perdoa os irmãos e morre no Egito com 110 anos.",
+    "places": [
+     "egypt",
+     "atad",
+     "hebron"
+    ]
+   }
+  ],
+  "modes": {
+   "none": {
+    "name": "Sem territórios",
+    "pername": "Gênesis: terra, águas e lugares",
+    "desc": "Só terra, águas e lugares. Ligue uma camada para ver as nações e os povos de Gênesis."
+   },
+   "nations": {
+    "name": "As nações (Gn 10)",
+    "pername": "A tábua das nações (Gn 10)",
+    "desc": "Gênesis 10 dá aos povos os nomes pelos quais foram conhecidos mais tarde. As cores mostram a linhagem de Jafé, Cam e Sem; povos fora do mapa aparecem na borda. Os lugares seguem as identificações usuais, e muitas são discutidas."
+   },
+   "world": {
+    "name": "O mundo c. 2000 a.C.",
+    "pername": "O Oriente Próximo c. 2100–1900 a.C.",
+    "desc": "As potências da época de Abraão na datação conservadora: Ur III até Elão tomar Ur c. 2004 a.C., o Reino Médio do Egito, as cidades-estado da Síria e Assur, os hurritas ao norte, pastores amorreus na estepe e Canaã de aldeias e pastores. Se os patriarcas forem datados mais tarde, o quadro é a época de Mari e de Hamurábi."
+   },
+   "peoples": {
+    "name": "Vizinhos dos patriarcas",
+    "pername": "Os povos em volta dos patriarcas (Gn 12–50)",
+    "desc": "Os povos que Abraão, Isaque e Jacó encontraram em Canaã e ao redor, e os parentes de Abraão que viraram nações: Moabe, Amom, Edom, Ismael, Midiã e Arã. As fronteiras vêm de textos posteriores e são aproximadas."
+   }
+  },
+  "kinds": {
+   "japheth": "Linhagem de Jafé",
+   "ham": "Linhagem de Cam",
+   "shem": "Linhagem de Sem",
+   "power": "Grande potência",
+   "state": "Reino ou cidade-estado",
+   "people": "Povos e pastores",
+   "family": "Família de Jacó",
+   "kin": "Parentes de Abraão",
+   "land": "Povos da terra"
+  },
+  "terr": {
+   "n_javan": {
+    "name": "Javã",
+    "ref": "Gn 10:2,4-5; Is 66:19; Ez 27:13",
+    "text": "Filho de Jafé: os gregos jônios do litoral e das ilhas do mar Egeu. Entre seus filhos estão Elisá e Quitim (Chipre); deles se espalharam os povos das costas (10:5). Essa identificação é bem aceita."
+   },
+   "n_gomer": {
+    "name": "Gômer",
+    "ref": "Gn 10:2-3; Ez 38:6",
+    "text": "Filho de Jafé, pai de Asquenaz, Rifate e Togarma. Em geral ligado aos cimérios (os gimirrai dos textos assírios); aqui posto na Capadócia, que a tradição armênia chamava Gamir. A área exata é incerta."
+   },
+   "n_tubal": {
+    "name": "Tubal e Meseque",
+    "ref": "Gn 10:2; Ez 27:13; 38:2",
+    "text": "Filhos de Jafé, quase sempre citados juntos. Correspondem a Tabal e Mushki dos registros assírios, povos do centro e do leste da Anatólia; Ezequiel os cita como mercadores de bronze e escravos. A identificação é provável."
+   },
+   "n_togarmah": {
+    "name": "Togarma",
+    "ref": "Gn 10:3; Ez 27:14; 38:6",
+    "text": "Filho de Gômer. Em geral situado no leste da Anatólia, rumo à Armênia, talvez a Til-Garimmu dos textos assírios; Ezequiel diz que Bete-Togarma vendia cavalos e mulas. A identificação é provável, mas não certa."
+   },
+   "n_madai": {
+    "name": "Madai (medos)",
+    "ref": "Gn 10:2; 2Rs 17:6; Dn 5:28",
+    "text": "Filho de Jafé: os medos do noroeste do Irã, nos montes Zagros. Mais tarde Israel foi levado para as cidades dos medos. A identificação é segura."
+   },
+   "n_mizraim": {
+    "name": "Mizraim (Egito)",
+    "ref": "Gn 10:6,13-14",
+    "text": "Filho de Cam; Mizraim é o nome hebraico do Egito. Entre seus descendentes estão os casluins, dos quais saíram os filisteus (10:14). Mizraim é certamente o Egito; alguns dos povos ligados a ele não são identificados com certeza."
+   },
+   "n_canaan": {
+    "name": "Canaã",
+    "ref": "Gn 10:6,15-19",
+    "text": "Filho de Cam e pai de Sidom, Hete, dos jebuseus, amorreus, heveus, arvadeus, hamateus e outros. A área segue os limites de 10:19: de Sidom até Gerar e Gaza, e rumo a Sodoma e Gomorra."
+   },
+   "n_nimrod": {
+    "name": "Reino de Ninrode",
+    "ref": "Gn 10:8-12; Mq 5:6",
+    "text": "Ninrode, filho de Cuxe, poderoso caçador diante do SENHOR. Seu reino começou em Babel, Ereque e Acade, na terra de Sinear, e dali ele foi para a Assíria e edificou Nínive e Calá. Não se sabe quem foi Ninrode na história."
+   },
+   "n_lud": {
+    "name": "Lude",
+    "ref": "Gn 10:22; Is 66:19",
+    "text": "Filho de Sem. A maioria liga Lude à Lídia, no oeste da Anatólia, embora os lídios falassem uma língua indo-europeia. A identificação é provável, não segura."
+   },
+   "n_aram": {
+    "name": "Arã",
+    "ref": "Gn 10:22-23",
+    "text": "Filho de Sem, pai dos arameus da Síria e da grande curva do Eufrates. Os parentes de Abraão em Harã viviam entre eles (Gn 24:10; 25:20). A identificação é segura."
+   },
+   "n_asshur": {
+    "name": "Assur (Assíria)",
+    "ref": "Gn 10:11,22",
+    "text": "Filho de Sem, antepassado da Assíria, no alto Tigre, em torno da cidade de Assur. Gênesis também diz que Ninrode foi para a Assíria e edificou Nínive (10:11). A identificação é segura."
+   },
+   "n_arpachshad": {
+    "name": "Arfaxade",
+    "ref": "Gn 10:22,24; 11:10-13",
+    "text": "Filho de Sem e antepassado de Héber e de Abrão. Muitos o situam a leste do Tigre, perto de Arrapha (atual Kirkuk), mas isso é incerto; outros pensam no sul da Mesopotâmia."
+   },
+   "n_elam": {
+    "name": "Elão",
+    "ref": "Gn 10:22; 14:1; Dn 8:2",
+    "text": "Filho de Sem: Elão, no sudoeste do Irã, com a capital em Susã. Quedorlaomer, rei de Elão, chefiou os reis do oriente em Gn 14. A identificação é segura, embora a língua elamita não seja semítica."
+   },
+   "n_joktan": {
+    "name": "Filhos de Joctã (Arábia)",
+    "ref": "Gn 10:25-30",
+    "text": "Joctã, irmão de Pelegue, foi pai de treze povos, entre eles Sabá, Ofir e Havilá, que viveram na Arábia (10:30). Ficam além deste mapa e aparecem na borda sudeste. A maioria dos nomes só tem localização aproximada."
+   },
+   "w_ur3": {
+    "name": "Terceira Dinastia de Ur",
+    "ref": "Gn 11:28,31",
+    "text": "Ur-Nammu e seu filho Shulgi governaram a Suméria e Acade a partir de Ur (c. 2112–2004 a.C.), com templos, estradas e milhares de registros escritos. Elão saqueou Ur c. 2004 a.C. Na datação conservadora, Abrão cresceu em Ur nesses anos."
+   },
+   "w_egypt": {
+    "name": "Egito, Reino Médio",
+    "ref": "Gn 12:10-20",
+    "text": "O Egito foi reunificado por Mentuhotep II c. 2055 a.C., e começou o Reino Médio. Pastores semitas desciam ao Egito nas fomes, como Abrão. O reino era forte ao longo do Nilo; o Sinai e o Neguebe ficavam fora dele."
+   },
+   "w_elam": {
+    "name": "Elão",
+    "ref": "Gn 14:1,9",
+    "text": "Elão, governado pelos reis de Shimashki e com centro em Susã, se levantou contra Ur e a destruiu c. 2004 a.C. Gênesis 14 cita Quedorlaomer, rei de Elão, à frente de uma coligação; nenhum registro fora da Bíblia o menciona."
+   },
+   "w_ashur": {
+    "name": "Assur",
+    "ref": "Gn 2:14; 10:11",
+    "text": "Assur era uma pequena cidade-estado no Tigre, por um tempo sob Ur, que enriqueceu com o comércio de estanho e tecidos com a Anatólia. Seu império veio muito depois."
+   },
+   "w_mari": {
+    "name": "Mari",
+    "ref": "",
+    "text": "Mari, no médio Eufrates, controlava o comércio do rio entre a Babilônia e a Síria. A Bíblia não a menciona, mas seu arquivo posterior (c. 1800–1760 a.C.) mostra um mundo de tribos amorreias e de nomes muito parecidos com os de Gênesis."
+   },
+   "w_ebla": {
+    "name": "Ebla e o norte da Síria",
+    "ref": "",
+    "text": "Ebla, ao sul de Alepo, e outras cidades-estado governavam o norte da Síria; Ebla foi reconstruída depois de uma destruição anterior. A Bíblia não cita Ebla, e as primeiras afirmações de que suas tábuas mencionam Sodoma não são aceitas."
+   },
+   "w_hurri": {
+    "name": "Hurritas",
+    "ref": "Gn 14:6; 36:20-30",
+    "text": "Os hurritas viviam nas montanhas do norte, em torno de Urkesh e do alto Habor, perto de Harã. Alguns ligam a eles os horeus de Seir, mas isso é discutido."
+   },
+   "w_anatolia": {
+    "name": "Cidades-estado da Anatólia",
+    "ref": "",
+    "text": "Kanesh e outras cidades do centro da Anatólia negociavam com mercadores de Assur, que moravam ali num bairro próprio. O reino heteu posterior nasceu dessa terra."
+   },
+   "w_amorites": {
+    "name": "Amorreus",
+    "ref": "Gn 14:7,13; 15:16",
+    "text": "Os amorreus (martu para os sumérios) eram pastores da estepe síria que avançavam sobre a Mesopotâmia; Ur levantou um muro contra eles. Gênesis também conhece amorreus em Canaã, como Manre, aliado de Abrão (14:13)."
+   },
+   "w_canaan": {
+    "name": "Canaã",
+    "ref": "Gn 12:5-6",
+    "text": "Canaã tinha poucas cidades muradas nesses anos (Bronze Antigo IV / Bronze Médio I): aldeias, acampamentos e pastores. Isso combina com quem morava em tendas, como Abrão, indo de Siquém a Betel e ao Neguebe."
+   },
+   "p_goshen": {
+    "name": "Gósen",
+    "ref": "Gn 45:10; 47:27",
+    "text": "A terra no leste do delta do Nilo onde a família de Jacó se estabeleceu com os rebanhos. Gênesis também a chama de terra de Ramessés (47:11). Sua posição no delta é bem segura; seus limites, não."
+   },
+   "p_hittites": {
+    "name": "Filhos de Hete",
+    "ref": "Gn 23; 26:34; 27:46",
+    "text": "Os filhos de Hete moravam em Hebrom e venderam a Abraão a caverna de Macpela; Esaú se casou com mulheres heteias. A ligação deles com o império heteu da Anatólia é discutida; talvez fossem um povo local de nome parecido."
+   },
+   "p_canaanites": {
+    "name": "Cananeus e ferezeus",
+    "ref": "Gn 12:6; 13:7; 34:30",
+    "text": "O povo da terra na região montanhosa, já presente quando Abrão chegou a Siquém. Os ferezeus talvez fossem moradores de aldeias. Jacó os temeu depois da matança em Siquém."
+   },
+   "p_philistines": {
+    "name": "Filisteus de Gerar",
+    "ref": "Gn 21:32-34; 26:1,14-18",
+    "text": "Abimeleque, rei de Gerar, fez alianças com Abraão e com Isaque. As grandes cidades filisteias vieram séculos depois, por isso alguns falam em anacronismo; outros veem um grupo egeu anterior ou um nome posterior dado à mesma terra."
+   },
+   "p_rephaim": {
+    "name": "Refains, zuzins e emins",
+    "ref": "Gn 14:5; Dt 2:10-11,20",
+    "text": "Povos a leste do Jordão vencidos por Quedorlaomer em Asterote-Carnaim, Hã e Savé-Quiriataim. Deuteronômio diz que eram altos e que Moabe os chamava de emins e Amom, de zanzumins."
+   },
+   "p_ammon": {
+    "name": "Amom",
+    "ref": "Gn 19:38; Dt 2:19",
+    "text": "Amom descende de Ló por meio da filha mais nova. A área mostra a terra que ocuparam mais tarde, no alto Jaboque, a leste de Gileade."
+   },
+   "p_moab": {
+    "name": "Moabe",
+    "ref": "Gn 19:37; Dt 2:9",
+    "text": "Moabe descende de Ló por meio da filha mais velha. A área mostra sua terra posterior, no planalto a leste do mar Salgado."
+   },
+   "p_edom": {
+    "name": "Edom (Seir)",
+    "ref": "Gn 32:3; 36",
+    "text": "Esaú, que é Edom, se fixou na região montanhosa de Seir, a sudeste do mar Salgado, onde antes viviam os horeus. Gênesis 36 lista seus clãs e os reis de Edom."
+   },
+   "p_ishmael": {
+    "name": "Ismaelitas",
+    "ref": "Gn 25:12-18; 37:25-28",
+    "text": "As doze tribos de Ismael habitavam 'desde Havilá até Sur, que olha para o Egito'. Mercadores ismaelitas levaram José ao Egito. Sua área é conhecida só de modo aproximado."
+   },
+   "p_midian": {
+    "name": "Midianitas",
+    "ref": "Gn 25:1-6; 37:28,36",
+    "text": "Midiã era filho de Abraão com Quetura, mandado para o oriente. Mercadores midianitas tomaram parte na venda de José. Em geral são situados a leste do golfo de Ácaba."
+   },
+   "p_aram": {
+    "name": "Arameus de Padã-Arã",
+    "ref": "Gn 22:20-23; 24; 29–31",
+    "text": "A família de Naor, Betuel e Labão morava em Padã-Arã, em volta de Harã. As esposas de Isaque e de Jacó vieram dali, e Jacó serviu Labão por vinte anos."
+   },
+   "p_egypt": {
+    "name": "Egito",
+    "ref": "Gn 12:10-20; 41:41-57",
+    "text": "O grande reino do Nilo, para onde Abrão desceu na fome e onde José governou sob Faraó. Gênesis não dá o nome de nenhum faraó, por isso a dinastia exata é discutida."
+   }
+  },
+  "edge": {
+   "put": "← Pute (Líbia)",
+   "cush": "↓ Cuxe (Núbia)",
+   "caphtor": "← Caftor (Creta)",
+   "magog": "↑ Magogue, Asquenaz, Rifate",
+   "tiras": "↑ Tirás",
+   "sheba": "↓ Sabá, Havilá, Ofir (Arábia)",
+   "tarshish": "← Társis, Dodanim"
+  },
+  "water": [
+   "Mar Grande (Mediterrâneo)",
+   "Golfo de Suez",
+   "Golfo de Ácaba",
+   "Mar Inferior (golfo Pérsico)",
+   "Mar Cáspio",
+   "Lago de Van",
+   "Lago de Úrmia",
+   "Mar Salgado (mar Morto)",
+   "Mar de Quinerete",
+   "Eufrates",
+   "Tigre (Hidéquel)",
+   "Nilo",
+   "Balique",
+   "Habor",
+   "Orontes",
+   "Jordão",
+   "Braço pelusíaco (antigo)",
+   "Araxes",
+   "Karun",
+   "Diyala",
+   "Grande Zab"
+  ],
+  "roads": {
+   "euphrates": "Estrada do Eufrates",
+   "harran": "Estrada de Harã e Damasco",
+   "tigris": "Estrada do Tigre",
+   "susa": "Estrada de Susã",
+   "maris": "Caminho do Mar",
+   "kings": "Estrada Real",
+   "shur": "Caminho de Sur",
+   "coastS": "Estrada da costa fenícia",
+   "ridge": "Estrada da Serra",
+   "coast": "Estrada do litoral",
+   "arabah": "Caminho da Arabá",
+   "negev": "Estrada do Neguebe",
+   "jezreel": "Estrada do vale de Jezreel",
+   "jericho": "Estrada de Jericó",
+   "jordan": "Estrada do vale do Jordão",
+   "bashan": "Estrada para Damasco",
+   "horon": "Subida de Bete-Horom",
+   "sorek": "Estrada do vale de Soreque",
+   "elah": "Estrada do vale de Elá"
+  },
+  "tl": [
+   [
+    "—",
+    "O dilúvio; a arca repousa sobre os montes de Ararate (Gn 8:4)"
+   ],
+   [
+    "c. 2166 a.C.",
+    "Abrão nasce em Ur (Gn 11:26-28)"
+   ],
+   [
+    "c. 2091 a.C.",
+    "Abrão, com 75 anos, sai de Harã para Canaã (Gn 12:4)"
+   ],
+   [
+    "c. 2067 a.C.",
+    "Aliança da circuncisão; Sodoma destruída (Gn 17–19)"
+   ],
+   [
+    "c. 2066 a.C.",
+    "Nasce Isaque; Abraão tem 100 anos (Gn 21:5)"
+   ],
+   [
+    "c. 2006 a.C.",
+    "Nascem Jacó e Esaú; Isaque tem 60 anos (Gn 25:26)"
+   ],
+   [
+    "c. 1991 a.C.",
+    "Abraão morre com 175 anos (Gn 25:7-8)"
+   ],
+   [
+    "c. 1929 a.C.",
+    "Jacó foge para Labão, em Harã (Gn 28)"
+   ],
+   [
+    "c. 1898 a.C.",
+    "José, com 17 anos, é vendido para o Egito (Gn 37:2,28)"
+   ],
+   [
+    "c. 1885 a.C.",
+    "José, com 30 anos, governa o Egito sob Faraó (Gn 41:46)"
+   ],
+   [
+    "c. 1876 a.C.",
+    "Jacó, com 130 anos, desce ao Egito (Gn 47:9)"
+   ],
+   [
+    "c. 1805 a.C.",
+    "José morre com 110 anos (Gn 50:26)"
+   ]
+  ],
+  "tlNote": "As datas seguem a cronologia conservadora, feita com as idades de Gênesis e 1Rs 6:1; muitos estudiosos datam os patriarcas mais tarde, c. 1900–1700 a.C.",
+  "sourcesText": "As identificações dos lugares seguem o OpenBible.info; os povos de Gênesis 10 seguem as identificações usuais dos atlas bíblicos de referência. As fronteiras são aproximadas e desenhadas para ensino. O relevo vem de dados de terreno SRTM e os rios, do OpenStreetMap e do Natural Earth, com o antigo braço pelusíaco do Nilo e o mar Morto no seu nível antigo, mais alto. Os três locais da arca mostrados são tradições, não descobertas."
+ }
+}

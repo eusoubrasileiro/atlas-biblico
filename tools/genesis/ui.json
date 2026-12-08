@@ -1,0 +1,42 @@
+{
+ "en": {
+  "title": "Atlas of Genesis: the Patriarchs",
+  "subtitle": "From Ararat and Ur to Canaan and Egypt, about 2100–1800 BC. Switch layers, click a place, or read along chapter by chapter.",
+  "tabLayers": "Layers", "tabRead": "Read along", "tabPlace": "Details",
+  "search": "Find a place: Ur, Harran, Bethel, Goshen…",
+  "borders": "Peoples and lands", "journeys": "Journeys", "steps": "Steps", "close": "Close", "stepByStep": "step by step",
+  "map": "Map", "lRoads": "Ancient roads", "lRegions": "Regions", "lTribes": "", "lRivers": "Water names",
+  "symbols": "Symbols: ● town, ▲ mountain, ⊗ battle, italic = region. Zoom in for smaller places.",
+  "timeline": "Timeline (approximate dates)",
+  "sources": "Sources and how this map was made",
+  "readAt": "Read on BibleGateway", "readCh": "Read {ch} on BibleGateway", "placesOnMap": "Places on the map",
+  "readHint": "Use ‹ › or the arrow keys to move through the 50 chapters; the map follows.",
+  "noPlace": "No place selected", "noPlaceText": "Click any place on the map, or search for one under Layers, to see everything that happened there.",
+  "today": "Today", "meaning": "Meaning", "happened": "What happened here", "through": "Journeys through here",
+  "cert": {"sure": "certain", "likely": "probable", "uncertain": "uncertain"},
+  "zoomIn": "Zoom in", "zoomOut": "Zoom out", "fit": "Whole map", "prev": "Previous chapter", "next": "Next chapter", "chapter": "Chapter",
+  "lang": "Português",
+  "tapHint": "Tap an area on the map or in the key to read about it.",
+  "credits": "Relief: Terrain Tiles (SRTM, AWS). Rivers: © OpenStreetMap contributors, Natural Earth. Sites: OpenBible.info (CC BY). Borders are approximate teaching sketches."
+ },
+ "pt": {
+  "title": "Atlas de Gênesis: os patriarcas",
+  "subtitle": "De Ararate e Ur a Canaã e ao Egito, por volta de 2100–1800 a.C. Troque as camadas, clique num lugar ou leia junto, capítulo por capítulo.",
+  "tabLayers": "Camadas", "tabRead": "Leitura", "tabPlace": "Detalhes",
+  "search": "Encontre um lugar: Ur, Harã, Betel, Gósen…",
+  "borders": "Povos e terras", "journeys": "Viagens", "steps": "Etapas", "close": "Fechar", "stepByStep": "passo a passo",
+  "map": "Mapa", "lRoads": "Estradas antigas", "lRegions": "Regiões", "lTribes": "", "lRivers": "Nomes das águas",
+  "symbols": "Símbolos: ● cidade, ▲ monte, ⊗ batalha, itálico = região. Aproxime para ver lugares menores.",
+  "timeline": "Linha do tempo (datas aproximadas)",
+  "sources": "Fontes e como este mapa foi feito",
+  "readAt": "Ler no BibleGateway", "readCh": "Ler {ch} no BibleGateway", "placesOnMap": "Lugares no mapa",
+  "readHint": "Use ‹ › ou as setas do teclado para percorrer os 50 capítulos; o mapa acompanha.",
+  "noPlace": "Nenhum lugar selecionado", "noPlaceText": "Clique em qualquer lugar do mapa, ou procure um em Camadas, para ver tudo o que aconteceu ali.",
+  "today": "Hoje", "meaning": "Significado", "happened": "O que aconteceu aqui", "through": "Viagens que passam por aqui",
+  "cert": {"sure": "certa", "likely": "provável", "uncertain": "incerta"},
+  "zoomIn": "Aproximar", "zoomOut": "Afastar", "fit": "Mapa inteiro", "prev": "Capítulo anterior", "next": "Próximo capítulo", "chapter": "Capítulo",
+  "lang": "English",
+  "tapHint": "Toque numa área do mapa ou da legenda para ler sobre ela.",
+  "credits": "Relevo: Terrain Tiles (SRTM, AWS). Rios: © colaboradores do OpenStreetMap, Natural Earth. Lugares: OpenBible.info (CC BY). Fronteiras: esboços aproximados, para estudo."
+ }
+}
